@@ -245,6 +245,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [CleanRedact](https://cleanredact.businessutil.com/) - Strip hidden data that survives a PDF redaction
 - [Closing Cost Tolerance Check](https://tridcheck.businessutil.com/) - Check your Closing Disclosure against the Loan Estimate and see the refund your lender owes
 - [Colorado Late Fee Check](https://colatefee.businessutil.com/) - Check Colorado late fees on your rent ledger and get a refund letter
+- [Compare Two Excel Files](https://excelcompare.businessutil.com/) - Compare Two Excel Files: find every change between two spreadsheets
 - [ConduitBend](https://conduitbend.businessutil.com/) - Conduit bend marks in feet, inches and 1/16, with bender take-up and shrink applied
 - [Contratos Temporales Check](https://estemporales.businessutil.com/) - Find when chained temporary contracts make a worker permanent in Spain
 - [Controlled Substance Record Checker](https://dea1304.businessutil.com/) - Check controlled-substance receipts and dispensings against 21 CFR 1304.22 from a CSV
@@ -313,6 +314,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Money Claim Interest](https://ukclaimint.businessutil.com/) - Work out 8% interest on an unpaid debt and build a letter of claim
 - [MTD Client Checker](https://ukmtdlist.businessutil.com/) - Sort your clients by Making Tax Digital start date
 - [Multisim to PDF](https://ms14pdf.businessutil.com/) - Open a Multisim .ms14 file and save the circuit as PDF
+- [Notebook to PDF](https://ipynbpdf.businessutil.com/) - Notebook to PDF: turn a Jupyter .ipynb into a PDF and HTML in your browser
 - [Numbers to Excel](https://numbersexcel.businessutil.com/) - Numbers to Excel: open a .numbers file on Windows as .xlsx
 - [NY Deposit Letter](https://nydeposit.businessutil.com/) - Make a New York security deposit demand letter with the 14-day deadline worked out
 - [NyUniform: NY Hospitality Uniform Maintenance Pay Owed](https://nyuniform.businessutil.com/) - Work out the uniform maintenance pay owed for each week in New York restaurants and hotels
@@ -435,6 +437,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [TicketArchive](https://ticketarchive.businessutil.com/) - Read a Zendesk export with every comment
 - [TraceSplit](https://tracesplit.businessutil.com/) - Message trace CSV: one row per recipient, split by sender or status
 - [VCF to CSV](https://vcfcsv.businessutil.com/) - Turn your vCard contacts into a CSV with one row per contact
+- [Winmail.dat Opener](https://winmailopen.businessutil.com/) - Winmail.dat Opener: open a winmail.dat file and get its attachments
 
 ## Online shops and payouts
 
@@ -457,6 +460,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 
 - [ABACheck](https://abacheck.businessutil.com/) - Check and repair an ABA bulk payment file before the bank rejects it
 - [Banesco payroll TXT](https://banescord.businessutil.com/) - Spreadsheet to Banesco bulk payment TXT (Dominican Republic)
+- [Bank Statement to Excel](https://bankstatementexcel.businessutil.com/) - Convert bank statement PDFs to Excel and CSV, one row per transaction
 - [CAMREC to MP4](https://camrecmp4.businessutil.com/) - Convert Camtasia .camrec recordings to MP4
 - [CodaCSV](https://codacsv.businessutil.com/) - Convert Belgian CODA bank statements to a clean CSV
 - [CPA-005 File Checker](https://cpa005.businessutil.com/) - Check a CPA-005 direct deposit file, or build one from your payee list
