@@ -154,6 +154,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Broken JPG Repair](https://jpgfix.businessutil.com/) - Repair JPG photos that will not open
 - [Burst Keep](https://burstkeep.businessutil.com/) - Keep one photo per burst from a phone folder and move the rest aside
 - [CarArt](https://carart.businessutil.com/) - Shrink MP3 cover art so your car stereo shows it
+- [CBZ to PDF](https://cbzpdf.businessutil.com/) - CBZ to PDF: convert a .cbz comic to PDF in your browser
 - [ClipPeel](https://clippeel.businessutil.com/) - Turn a Clip Studio Paint .clip file into a layered PSD and one PNG per layer
 - [ComicProof](https://comicproof.businessutil.com/) - Make a PDF proof from a Clip Studio project
 - [CutBridge](https://cutbridge.businessutil.com/) - Move a Final Cut Pro timeline into Premiere, cut by cut
@@ -307,6 +308,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [MADEPOSIT](https://madeposit.businessutil.com/) - Work out the Massachusetts security-deposit interest owed to each tenant, with the yearly statement
 - [Maryland Deposit Return Planner](https://mddeposit.businessutil.com/) - Plan Maryland security deposit caps, 45-day returns, interest and itemized lists for every move-out from a CSV
 - [Maryland Lien Deadline Planner](https://mdlien.businessutil.com/) - Plan Maryland subcontractor notice and lien petition deadlines for every job from a CSV
+- [MHT to PDF](https://mhtpdf.businessutil.com/) - MHT to PDF: open a saved web page (.mht, .mhtml, .webarchive) as a PDF and HTML in your browser
 - [Minnesota Deposit Return Planner](https://mndeposit.businessutil.com/) - Plan Minnesota security deposit returns, interest and statements for every move-out from a CSV
 - [Miranda Chat History Exporter](https://mirandadat.businessutil.com/) - Open a Miranda IM profile .dat and save every chat as HTML, TXT and CSV
 - [Missouri Deposit Return Planner](https://modeposit.businessutil.com/) - Plan Missouri security deposit returns and the 30-day deadline for every move-out from a CSV
