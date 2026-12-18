@@ -1,0 +1,820 @@
+# Tools for files that will not open
+
+A list of small, single-purpose browser tools. Each one opens, converts or repairs one specific kind of file or export: an old document format, a phone backup, a chat export, a bank or tax file.
+
+Every tool runs in your browser and has its own page with a sample file, its limits and its price. Most are paid, with a free preview first.
+
+This list is kept by the team that makes these tools ([businessutil.com](https://businessutil.com/)). If a tool fails with your file, each page has a contact form.
+
+## Contents
+
+- [Chats, phone backups and personal data exports](#chats-phone-backups-and-personal-data-exports)
+- [Photos, video, audio and creative files](#photos-video-audio-and-creative-files)
+- [Old documents, Office and PDF files](#old-documents-office-and-pdf-files)
+- [IT and admin exports](#it-and-admin-exports)
+- [Online shops and payouts](#online-shops-and-payouts)
+- [Bank and payment files](#bank-and-payment-files)
+- [US payroll and state wage files](#us-payroll-and-state-wage-files)
+- [US W-2, 1099 and federal filings](#us-w-2-1099-and-federal-filings)
+- [US personal tax calculators](#us-personal-tax-calculators)
+- [EU and UK tax](#eu-and-uk-tax)
+- [Canada tax files](#canada-tax-files)
+- [Latin America tax files](#latin-america-tax-files)
+- [Payroll and tax in other countries](#payroll-and-tax-in-other-countries)
+- [More tools](#more-tools)
+
+## Chats, phone backups and personal data exports
+
+- [AbOpen](https://abopen.businessutil.com/) - Open an Android adb backup .ab file as a tar and a ZIP of its files
+- [AnkiPrint](https://ankiprint.businessutil.com/) - Print an Anki deck as cards: a PDF with pictures, plus HTML
+- [ApkgBridge](https://apkgbridge.businessutil.com/) - Get the cards, text and media files out of an Anki .apkg
+- [Apple Health CSV](https://applehealthcsv.businessutil.com/) - Turn an Apple Health export into one CSV per metric
+- [Apple Health PDF Report](https://healthpdf.businessutil.com/) - Turn an Apple Health export into a doctor-ready PDF for the dates you choose
+- [Basecamp Export to CSV](https://basecampcsv.businessutil.com/) - Turn your Basecamp export into CSV files and one PDF per project
+- [BlueskyCar](https://blueskycar.businessutil.com/) - Turn your Bluesky export (.car) into CSV and a readable page
+- [BookFix](https://bookfix.businessutil.com/) - Fix garbled quotes and accents in an EPUB
+- [BooksOut](https://booksout.businessutil.com/) - Get your Apple Books highlights out as Markdown files and a CSV
+- [CallogBackup](https://callogbackup.businessutil.com/) - Export your iPhone call history from a backup to a CSV and a report
+- [CardFix](https://cardfix.businessutil.com/) - Repair garbled vCard names and rescue dropped photos
+- [Chat to Slack](https://chat2slack.businessutil.com/) - Turn Discord, Telegram and WhatsApp chats into a Slack import file
+- [Clue Data PDF](https://cluepdf.businessutil.com/) - Turn your Clue data export into a report for your doctor
+- [ColorNote Backup Reader](https://colornoteopen.businessutil.com/) - Open your ColorNote backup file and get every note and checklist as TXT, Markdown and CSV
+- [Daylio Backup Reader](https://daylioback.businessutil.com/) - Turn your Daylio backup into CSV and Markdown, with a year in moods
+- [DayOnePrint](https://dayoneprint.businessutil.com/) - Turn a Day One JSON export into a printable journal with photos inline
+- [EML Threads to PDF](https://emlthreads.businessutil.com/) - Group .eml emails into threads and export each thread as one PDF, in your browser
+- [EmlxOut](https://emlxout.businessutil.com/) - Export Apple Mail .emlx messages to .eml, mbox and an index in your browser
+- [Facebook Posts Export](https://fbposts.businessutil.com/) - Turn your Facebook posts into a WordPress import file, in your browser
+- [FbDates](https://fbdates.businessutil.com/) - Put the dates back into the photos from your Facebook download
+- [Final Cut Unused Media](https://fcpxmlunused.businessutil.com/) - Find the unused media in a Final Cut Pro library before you archive it
+- [FIT Activity Ledger](https://fitledger.businessutil.com/) - Turn a folder of .fit activity files into one ledger and monthly totals
+- [FIT R-R Extractor](https://fitrr.businessutil.com/) - Pull the beat-to-beat R-R intervals out of a .FIT file and save them as a CSV
+- [Fitbit Doctor Report](https://fitbitreport.businessutil.com/) - Turn your Fitbit data export into a PDF report for your doctor
+- [Fitbit to TCX](https://fitbittcx.businessutil.com/) - Turn your Fitbit workouts into TCX files for Garmin and Strava
+- [FitMerge](https://fitmerge.businessutil.com/) - Merge a Fit export into one daily CSV and a list of activities
+- [FlickrDate](https://flickrdate.businessutil.com/) - Put the dates and titles back into your Flickr photos
+- [GarminSets](https://garminsets.businessutil.com/) - Get every strength set from a Garmin .FIT workout as a CSV, with the weights
+- [Golf Scorecard CSV](https://golfscorecard.businessutil.com/) - Turn your Garmin Connect golf scorecards into one CSV row per hole
+- [Goodnotes to PDF](https://goodnotespdf.businessutil.com/) - Convert .goodnotes files to PDF without the Goodnotes app
+- [Google Chat Takeout to PDF](https://gchatpdf.businessutil.com/) - Turn your Google Chat Takeout into one PDF per conversation
+- [Google Keep to PDF](https://keeppdf.businessutil.com/) - Convert Google Keep Takeout notes to one searchable PDF, in your browser
+- [GroupMe Chat PDF](https://groupmeread.businessutil.com/) - Turn your GroupMe account export into one PDF per chat
+- [GVoiceTakeout](https://gvoicetakeout.businessutil.com/) - Turn a Google Voice Takeout into one spreadsheet of texts, calls and voicemails
+- [Health Connect Export Reader](https://hcreader.businessutil.com/) - Open your Health Connect export as one CSV per data type
+- [Hinote to PDF](https://hinotepdf.businessutil.com/) - Convert Huawei Notes .hinote files to PDF
+- [Huawei Health ZIP to GPX Converter](https://huaweihealthzip.businessutil.com/) - Turn your Huawei Health data export into GPX and TCX files, one per workout
+- [I-9 Retention and Reverification Schedule](https://i9purge.businessutil.com/) - Work out when each Form I-9 can be purged and which work authorizations need reverification, from your HR export
+- [iCloud Photo Dates](https://icloudphotodates.businessutil.com/) - Put the real capture dates back on an iCloud Photos export
+- [iMessageOpen](https://imessopen.businessutil.com/) - Read your iMessages from chat.db or sms.db, one PDF per conversation
+- [InfoPathOut](https://infopathout.businessutil.com/) - Export filled InfoPath forms to Excel, CSV and PDF
+- [InstaDates](https://instadates.businessutil.com/) - Put your Instagram photo export back on the right day
+- [Instagram Chat Book](https://igchatbook.businessutil.com/) - Turn Instagram or Messenger messages into a printable book
+- [iOS Backup Files](https://iosbackupfiles.businessutil.com/) - Browse an iPhone backup by app and export the Camera Roll with real file names
+- [iOS Bookmarks Export](https://iosbookmarks.businessutil.com/) - Export Safari history and bookmarks from an iPhone backup
+- [IPD Backup Export](https://ipdexport.businessutil.com/) - Export SMS from an old BlackBerry backup (.ipd) to HTML and CSV
+- [iPhone Voice Memo Export](https://iosvoicememos.businessutil.com/) - Export your iPhone Voice Memos from a backup, named by date and title
+- [Joplin JEX Archive Opener](https://jexopen.businessutil.com/) - Open a Joplin .jex export as folders of Markdown notes
+- [JulesExport](https://julesexport.businessutil.com/) - Turn a Google Jules export into one searchable archive
+- [Kindle Vocab to Anki](https://kindlevocab.businessutil.com/) - Turn your Kindle lookups into Anki cards, in your browser
+- [LabelKeep](https://labelkeep.businessutil.com/) - Split a Gmail Takeout mbox into per-label folders of .eml files
+- [LINE Chat PDF](https://linepdf.businessutil.com/) - Turn a LINE chat export into a readable PDF and Excel
+- [LivePair](https://livepair.businessutil.com/) - Pair your Live Photo stills with their MOV clips after an iCloud export
+- [Mac Contacts to vCard](https://abcdreader.businessutil.com/) - Turn your Mac Contacts database into a vCard and CSV
+- [Mbox Contacts](https://mboxcontacts.businessutil.com/) - List every contact in an MBOX file, with a CSV and vCard, in your browser
+- [Mbox Split by Year](https://mboxsplityear.businessutil.com/) - Split a big MBOX file into one .mbox per year or per sender, in your browser
+- [MboxDedupe](https://mboxdedupe.businessutil.com/) - Merge two MBOX files into one, sorted by date, with duplicates removed, in your browser
+- [MboxICS](https://mboxics.businessutil.com/) - Merge the calendar invites in an MBOX or .eml folder into one .ics, in your browser
+- [Medium Book](https://mediumbook.businessutil.com/) - Turn your Medium export into one EPUB book, in your browser
+- [Mem Notes Export](https://memexport.businessutil.com/) - Export your Mem notes to Markdown before Mem closes on 15 January 2027
+- [Messenger Export Fixer](https://messengerfix.businessutil.com/) - Fix broken accents and emoji in your Messenger export
+- [MoodleFiles](https://moodlefiles.businessutil.com/) - Get every file out of a Moodle course backup under its original name
+- [Moon+ Reader Highlights](https://moonreaderhl.businessutil.com/) - Turn Moon+ Reader highlights into Markdown, CSV and a PDF, grouped by book
+- [Notebook PDF](https://notebookpdf.businessutil.com/) - Turn a notebook export into printable PDF pages
+- [NoteStoreText](https://notestoretext.businessutil.com/) - Export your Apple Notes from NoteStore.sqlite as text and HTML files
+- [Old iPhone Backup Reader](https://mbdbopen.businessutil.com/) - Open an old iTunes iPhone backup and export its files with their real names
+- [Open BKF Files](https://bkfopen.businessutil.com/) - Open Windows XP .bkf backups on Windows 10 and 11 and get your files back
+- [Open OneNote Files](https://onepages.businessutil.com/) - Open OneNote .one section files and export every page as PDF or Markdown
+- [PaprikaOut](https://paprikaout.businessutil.com/) - Turn your Paprika recipe export into a recipe book and Markdown
+- [Pegasus Mail .PMM Converter (folders to mbox and EML)](https://pegasuspmm.businessutil.com/) - Open Pegasus Mail .PMM folders and save the mail as mbox files, EML files and a CSV
+- [Photos Captions Export](https://photoscaps.businessutil.com/) - Export your Apple Photos captions, keywords and albums to CSV
+- [Play Books Notes Export](https://playbooksout.businessutil.com/) - Turn your Google Play Books notes into Markdown files and a CSV, in your browser
+- [PocketBook Highlights](https://pocketbookhl.businessutil.com/) - Turn your PocketBook highlights, notes and bookmarks into Markdown and CSV
+- [Polar Export to TCX](https://polartcx.businessutil.com/) - Turn your Polar Flow data export into TCX files for Strava and Garmin
+- [Proton Export to MBOX](https://protonmbox.businessutil.com/) - Rebuild Proton Mail export folders as MBOX files, in your browser
+- [PWX to TCX/FIT](https://pwxconvert.businessutil.com/) - Turn your PWX workouts into TCX and FIT files for Strava and Garmin
+- [Recorder Markers Export](https://wavmarkers.businessutil.com/) - Export the marks from a WAV recording as a marker list
+- [Rekordbox USB Export Reader](https://rbusbread.businessutil.com/) - Read a rekordbox USB export.pdb and save its playlists as CSV, M3U and XML
+- [Respirator Fit Test Dates](https://fittest134.businessutil.com/) - Respirator fit test due dates from a CSV
+- [RoyaltyMerge](https://royaltymerge.businessutil.com/) - Merge music royalty exports from several distributors into one table with totals
+- [SAFT140](https://saftno140.businessutil.com/) - Turn a Norwegian ledger export into a SAF-T Financial 1.40 XML file, checked against the 1.40 rules
+- [Samsung Health CSV](https://samsunghealth.businessutil.com/) - Turn a Samsung Health export into clean CSV files, with steps and weight as readable sheets
+- [Saved Places Export](https://savedplaces.businessutil.com/) - Turn your saved places into KML and GPX files
+- [Screen Time Export](https://screentimeout.businessutil.com/) - Export your Mac Screen Time app usage to CSV
+- [Sdocx to PDF](https://sdocxpdf.businessutil.com/) - Convert Samsung Notes .sdocx files to PDF and text
+- [Slack Export to PDF](https://slackzip.businessutil.com/) - Turn your Slack export into one PDF per channel
+- [Sleep as Android Flattener](https://sleepandroid.businessutil.com/) - Flatten your Sleep as Android export into one CSV row per night
+- [SMS Backup PDF](https://smsbrpdf.businessutil.com/) - Turn an SMS Backup and Restore XML into one PDF per conversation
+- [Snapchat Chat PDF](https://snapchatchat.businessutil.com/) - Turn your Snapchat chat history into one PDF per friend
+- [Sticky Notes Database Reader](https://stickyplum.businessutil.com/) - Read your Windows Sticky Notes plum.sqlite and get every note as text
+- [Strava Export to GPX](https://stravagpx.businessutil.com/) - Turn your Strava bulk export into one GPX file per activity
+- [StreamYears](https://streamyears.businessutil.com/) - Compare your Spotify listening year by year from your data export
+- [Substack Book](https://substackbook.businessutil.com/) - Turn your Substack export into one EPUB and one PDF book, in your browser
+- [Swim Lengths CSV](https://swimlengths.businessutil.com/) - Turn a pool swim .fit file into one row per length
+- [Takeout Photo Dates](https://gphotosfix.businessutil.com/) - Put the dates and locations back into your Google Photos Takeout
+- [Teams Chat PDF](https://teamschat.businessutil.com/) - Turn your Microsoft Teams chat export into one PDF per chat
+- [Telegram Media Date](https://tgmediadate.businessutil.com/) - Rename Telegram Desktop photos and videos by the date of their message
+- [Text Message Book](https://textbook.businessutil.com/) - Turn text messages into a printable book with photos
+- [The Bat! .tbb to mbox Converter](https://tbbopen.businessutil.com/) - Open a The Bat! MESSAGES.TBB and save its mail as an mbox and a CSV
+- [ThreadPDF](https://threadpdf.businessutil.com/) - Save your iPhone or Mac text messages as one PDF per conversation
+- [TreeFix](https://treefix.businessutil.com/) - Repair garbled GEDCOM encoding and export clean UTF-8
+- [Trello Board to PDF](https://trellojson.businessutil.com/) - Turn a Trello board JSON export into a PDF and a CSV
+- [Unsubscribe Scan](https://unsubscan.businessutil.com/) - Find every newsletter sender in an MBOX file, with its unsubscribe link
+- [USMCA Origin Certificate](https://usmcacert.businessutil.com/) - Make USMCA certificates of origin for every exporter from a goods CSV
+- [Vault List](https://vaultlist.businessutil.com/) - Turn a 1Password export into a list you can read or print
+- [vCard Birthday Calendar](https://vcfbirthday.businessutil.com/) - Turn a vCard contacts file into a yearly birthday calendar in your browser
+- [VmgBridge](https://vmgbridge.businessutil.com/) - Turn old .vmg phone messages into an SMS Backup & Restore XML file and a CSV
+- [WangNotes](https://wangnotes.businessutil.com/) - Burn Wang annotations into a TIFF and save as PDF
+- [WellnessCSV](https://wellnesscsv.businessutil.com/) - Turn your Garmin export into a daily CSV of sleep, HRV, stress and steps
+- [WhatsApp Chat Export](https://wachatbackup.businessutil.com/) - Export WhatsApp chats from an iPhone backup to PDF and CSV
+- [WhatsApp to Excel](https://waexcel.businessutil.com/) - Turn a WhatsApp chat export into a clean Excel table
+- [WHOOP and Oura Merge](https://whoopoura.businessutil.com/) - Merge WHOOP and Oura exports into one daily CSV with sources
+- [Windows Cardfile .CRD Converter](https://cardfilecrd.businessutil.com/) - Turn a Windows Cardfile .crd file into a CSV and a vCard
+- [Windows Phone Message Backup Reader](https://wpmsgread.businessutil.com/) - Open a Windows Phone 8.1 .msg backup and read your texts as HTML, TXT and CSV
+- [X DMs to PDF](https://xdms.businessutil.com/) - Turn your X direct messages into one PDF per conversation
+- [Xero Multi-Org Consolidation](https://orgconsol.businessutil.com/) - Consolidate Xero reports from several organisations
+- [Xero Partial Asset Disposal](https://assetsplit.businessutil.com/) - Split a fixed asset for a partial disposal in Xero: remaining asset and journal
+- [XfaToCsv](https://xfacsv.businessutil.com/) - Export filled XFA PDF forms to CSV, one row per form
+- [Zepp to FIT](https://mifitfit.businessutil.com/) - Move your Zepp workouts to Strava and Garmin Connect
+
+## Photos, video, audio and creative files
+
+- [AiAudit](https://aiaudit.businessutil.com/) - Audit Illustrator and EPS files: fonts, inks, swatches and links as CSV
+- [AlsTempo](https://alstempo.businessutil.com/) - Get the tempo map and time signatures out of an Ableton Live set
+- [Audiobook MP3 Joiner](https://audiobookjoin.businessutil.com/) - Join MP3 chapter files into one audiobook with chapters, without re-encoding
+- [Broken JPG Repair](https://jpgfix.businessutil.com/) - Repair JPG photos that will not open
+- [Burst Keep](https://burstkeep.businessutil.com/) - Keep one photo per burst from a phone folder and move the rest aside
+- [CarArt](https://carart.businessutil.com/) - Shrink MP3 cover art so your car stereo shows it
+- [ClipPeel](https://clippeel.businessutil.com/) - Turn a Clip Studio Paint .clip file into a layered PSD and one PNG per layer
+- [ComicProof](https://comicproof.businessutil.com/) - Make a PDF proof from a Clip Studio project
+- [CutBridge](https://cutbridge.businessutil.com/) - Move a Final Cut Pro timeline into Premiere, cut by cut
+- [Edit Transfer](https://edittransfer.businessutil.com/) - Convert Audacity AUP3 to an editable REAPER project
+- [EncoreOpen](https://encopen.businessutil.com/) - Open your Encore .enc scores as MusicXML and MIDI
+- [Exposure Bridge](https://exposurebridge.businessutil.com/) - Interpolate Lightroom XMP exposure across a long timelapse
+- [EzCad to SVG](https://ezdsvg.businessutil.com/) - Convert EzCad .ezd files to SVG and DXF at real size
+- [HEIC Date Changer](https://heicdate.businessutil.com/) - Change the capture date of your HEIC photos without converting them to JPEG
+- [HX Camera to MP4](https://hxmp4.businessutil.com/) - Convert .264 and .265 camera recordings to MP4
+- [IdmlAudit](https://idmlaudit.businessutil.com/) - Audit an InDesign package: fonts, styles, links and swatches as CSV
+- [IdmlText](https://idmltext.businessutil.com/) - Extract InDesign IDML text to a CSV table and rebuild the file with your edits
+- [iPhoto Library Reader](https://iphotolib.businessutil.com/) - Read an old iPhoto library's Library.apdb into a CSV of photos, events, albums and keywords
+- [iPod and iPhone .ithmb to PNG Converter](https://ithmbopen.businessutil.com/) - Open .ithmb photo cache files from an old iPod or iPhone and save the pictures as PNG
+- [IPV to PNG](https://ipvpng.businessutil.com/) - Convert ibisPaint .ipv files to PNG
+- [LayerLedger](https://psdaudit.businessutil.com/) - PSD and PSB to CSV: layer tree, text with fonts, linked files, one-page summary
+- [Layout Rescue](https://layoutrescue.businessutil.com/) - Recover classic QuarkXPress layouts as InDesign IDML
+- [LensYear](https://lensyear.businessutil.com/) - Count the lenses and focal lengths you really use in a year of photos
+- [LightBurn to SVG](https://lbrnsvg.businessutil.com/) - Convert LightBurn .lbrn2 and .lbrn files to SVG and DXF at real size
+- [Lossless Rescue](https://losslessrescue.businessutil.com/) - Recover an Apple Lossless M4A with a missing index
+- [LrcatCSV](https://lrcatcsv.businessutil.com/) - Export a Lightroom Classic catalog to a CSV list of photos
+- [MatteStack](https://mattestack.businessutil.com/) - Convert EXR Cryptomatte masks to a 16-bit PSD
+- [MCFX to PDF](https://mcfxpdf.businessutil.com/) - Convert a CEWE photo book (.mcfx) to PDF
+- [Merchant Image Check](https://merchimg500.businessutil.com/) - Check product images against Google's 500 x 500 px minimum before January 2027
+- [Motion Photo Splitter](https://motionsplit.businessutil.com/) - Split Motion Photos into a JPG and an MP4
+- [NWC to PDF](https://nwcpdf.businessutil.com/) - Open NoteWorthy .nwc files as PDF, MIDI and MusicXML
+- [Pattern DXF](https://patterndxf.businessutil.com/) - Convert a layered sewing pattern PDF to DXF AAMA
+- [Photo a Day Calendar](https://pageaday.businessutil.com/) - Make a 2027 photo-a-day calendar from your own photos
+- [Photo Clock Shift](https://photoclockshift.businessutil.com/) - Fix the date on photos from a camera whose clock was wrong
+- [Photo Date From Name](https://namedate.businessutil.com/) - Put the dates back on photos from their file or folder names
+- [Photo to Cross-Stitch](https://photo2xstitch.businessutil.com/) - Photo to cross-stitch chart: symbols, colour key, stitch counts and skein estimate
+- [PhotoMapYear](https://photomapyear.businessutil.com/) - Turn your photo folder into a year travel map: KML, GPX, HTML and CSV
+- [Photos Library Unpacker](https://photoslibfix.businessutil.com/) - Get the original photos out of an Apple Photos library on Windows
+- [Picasa Faces and Albums](https://picasaini.businessutil.com/) - Read your Picasa faces, albums and stars in any photo app
+- [PreviewRescue](https://previewrescue.businessutil.com/) - Pull the largest JPEG out of each Lightroom preview file
+- [PrprojRelink](https://prprojrelink.businessutil.com/) - Point a Premiere project at moved footage in one pass
+- [RDWorks to SVG](https://rldsvg.businessutil.com/) - Convert RDWorks .rld files to SVG and DXF at real size
+- [Reconyx Trail Camera Photos to CSV](https://trailcamexif.businessutil.com/) - Read the temperature, moon phase and trigger hidden in Reconyx trail camera photos and save them as a CSV
+- [ReelIndex](https://prprojlist.businessutil.com/) - Premiere .prproj to CSV: clips per sequence, markers, bins and fonts
+- [Samsung Photo Trailer (SEF) Extractor](https://samsungsef.businessutil.com/) - Pull the sound, the second Dual Shot image and the depth map out of a Samsung photo
+- [SesOpen](https://sesopen.businessutil.com/) - Open your Cool Edit .ses sessions in Reaper
+- [Shotwell Library Export](https://shotwellout.businessutil.com/) - Turn your Shotwell photo.db into a CSV and XMP sidecars
+- [Sidecar Cleaner](https://sidecarclean.businessutil.com/) - Find the orphan sidecar files left in your photo folders
+- [SonarDepth CSV](https://sonardepth.businessutil.com/) - Export Humminbird GPS and depth to CSV
+- [SonarPeek](https://sonarpeek.businessutil.com/) - Turn a Lowrance sonar log into a GPS track and depth chart
+- [Story Audio](https://storyaudio.businessutil.com/) - Export Storyline audio with its slide list
+- [Studio3 to SVG](https://studio3svg.businessutil.com/) - Convert Silhouette Studio .studio3 files to SVG, DXF and PDF at real size
+- [SwatchBridge](https://swatchbridge.businessutil.com/) - Convert colour palettes between .ase, .aco, .act, .gpl and CSV
+- [ThumbSplit](https://thumbsplit.businessutil.com/) - Pull every JPEG thumbnail out of an Android gallery cache file
+- [TrailTile](https://trailtile.businessutil.com/) - Convert a GeoTIFF to a Garmin Custom Maps KMZ
+- [Tweet Book](https://tweetbook.businessutil.com/) - Turn your tweets into a printable book with photos
+- [Waveform Bridge](https://waveformbridge.businessutil.com/) - Convert TDMS waveforms to MF4 with channel timing
+- [WhatsApp Chat Book](https://wabook.businessutil.com/) - Turn a WhatsApp chat into a printable book with photos
+- [Windows Photo Gallery Tags to XMP Sidecars](https://wpgtagfix.businessutil.com/) - Turn Windows Photo Gallery tags, ratings and people into standard XMP sidecars and a CSV
+- [Windows thumbcache Thumbnail Extractor](https://thumbcachepull.businessutil.com/) - Pull the cached thumbnails out of Windows thumbcache\_\*.db files as images
+- [WpPkgOpen](https://wppkgopen.businessutil.com/) - Open a Wallpaper Engine scene.pkg and convert its .tex textures to PNG
+- [X Media Date](https://xmediadate.businessutil.com/) - Rename X archive photos and videos by the date of their tweet
+
+## Old documents, Office and PDF files
+
+- [1031 Exchange Deadlines](https://x1031clock.businessutil.com/) - Find your 45-day and 180-day 1031 exchange deadlines
+- [ABF to CSV](https://abfcsv.businessutil.com/) - Convert Axon ABF recordings to CSV, one file per sweep, with a plot
+- [ACA Affordability 2027](https://aca2027.businessutil.com/) - Check each employee's health premium against the 2027 ACA affordability limits
+- [ACA Large Employer Count](https://alecount.businessutil.com/) - Find out if your employer is an ACA Applicable Large Employer for next year
+- [AccdbOut](https://accdbout.businessutil.com/) - Export an Access database to CSV files
+- [Access Attachments](https://accessattachments.businessutil.com/) - Export Microsoft Access attachments by record
+- [Air Contaminant TWA](https://airpel.businessutil.com/) - Compute air contaminant 8-hour TWA and mixture index from a CSV
+- [APPR Claim Letter](https://apprclaim.businessutil.com/) - Work out your Canadian flight compensation and get the claim letter for the airline
+- [Arc Spaces Export](https://arcspaces.businessutil.com/) - Keep Arc Spaces and folders as bookmarks
+- [Arizona Deposit Return Planner](https://azdeposit.businessutil.com/) - Plan Arizona security deposit returns and the 14-day deadline for every move-out from a CSV
+- [Arizona Lien Deadline Planner](https://azliencl.businessutil.com/) - Plan Arizona preliminary notice and lien recording deadlines for every job from a CSV
+- [AU Rent Increase Check](https://aurentrise.businessutil.com/) - Check an Australian rent increase notice and get the earliest valid start date (VIC, QLD, WA)
+- [Avantage VGD to CSV](https://vgdcsv.businessutil.com/) - Convert Thermo Avantage .vgd XPS spectra to CSV and PNG plots
+- [Avionics Due Dates](https://avionicsdue.businessutil.com/) - Check altimeter, transponder and ELT due dates for a fleet from a CSV
+- [Baggage Claim Letter](https://bagclaim.businessutil.com/) - Get your baggage claim deadlines, the 1,519 SDR limit and a claim letter
+- [BioLogic MPR Export](https://mprout.businessutil.com/) - Open BioLogic EC-Lab .mpr files as CSV and PNG
+- [Blood Pressure Report](https://bpreport.businessutil.com/) - Home blood pressure readings turned into a printable report for your doctor
+- [Bulk PUB File Export](https://pubbulk.businessutil.com/) - Convert a folder of .pub files to PDF in one run
+- [CA Deposit Letter](https://cadeposit.businessutil.com/) - Make a California security deposit demand letter with the 21-day deadline worked out
+- [CA Final Pay Letter](https://cafinalpay.businessutil.com/) - Make a California final paycheck demand letter with the waiting-time penalty worked out
+- [Canada PR Residency Planner](https://pr730.businessutil.com/) - Count your 730 days in Canada for the five years before your application, from your trip list
+- [Canvas to Markdown](https://canvasmd.businessutil.com/) - Turn an Obsidian canvas into an outline, a PDF and a picture
+- [Cash Transaction Totals](https://ctragg.businessutil.com/) - Total cash per person per business day for CTR review from a CSV
+- [cClassTrib Check](https://cclasstrib.businessutil.com/) - Check the cClassTrib and CST-IBS/CBS codes in your product list against the official table
+- [CCTV DAV to MP4 Converter](https://davplay.businessutil.com/) - Convert a CCTV .dav clip to a standard MP4, with the camera time kept
+- [ChemStation to CSV](https://chemchcsv.businessutil.com/) - Convert Agilent ChemStation .ch files to CSV, with a plot
+- [Chrome Session Tab Recovery](https://chromesess.businessutil.com/) - Recover your lost Chrome, Edge or Brave tabs from the Session file as URLs, CSV and bookmarks
+- [Classic Mac Sound Extractor](https://sndresopen.businessutil.com/) - Turn the sounds in an old Mac resource fork into playable WAV files
+- [CleanRedact](https://cleanredact.businessutil.com/) - Strip hidden data that survives a PDF redaction
+- [Closing Cost Tolerance Check](https://tridcheck.businessutil.com/) - Check your Closing Disclosure against the Loan Estimate and see the refund your lender owes
+- [Colorado Late Fee Check](https://colatefee.businessutil.com/) - Check Colorado late fees on your rent ledger and get a refund letter
+- [ConduitBend](https://conduitbend.businessutil.com/) - Conduit bend marks in feet, inches and 1/16, with bender take-up and shrink applied
+- [Contratos Temporales Check](https://estemporales.businessutil.com/) - Find when chained temporary contracts make a worker permanent in Spain
+- [Controlled Substance Record Checker](https://dea1304.businessutil.com/) - Check controlled-substance receipts and dispensings against 21 CFR 1304.22 from a CSV
+- [CourtPDF25](https://courtpdf25.businessutil.com/) - Check your PDFs against the San Bernardino e-filing rules before you file
+- [Crane Certification Check](https://cranecert.businessutil.com/) - Check crane operator certifications from a CSV
+- [CrossrefCSV](https://crossrefcsv.businessutil.com/) - Turn a journal article spreadsheet into Crossref deposit XML
+- [CSV2IIF](https://csv2iif.businessutil.com/) - Turn a bank CSV into QuickBooks IIF, QBO and QIF import files
+- [CsvDateFix](https://csvdatefix.businessutil.com/) - Fix mixed day and month dates
+- [Dashcam GPS Track](https://dashgpx.businessutil.com/) - Turn dashcam MP4 clips into one GPX track and CSV
+- [Debt Validation Letter](https://debtvalidation.businessutil.com/) - Build a debt validation dispute letter with the validation period worked out
+- [DJI Flight Track](https://djisrt.businessutil.com/) - Turn DJI drone SRT files into a GPX track and chart
+- [DocxChanges](https://docxchanges.businessutil.com/) - Export Word tracked changes and comments to a CSV table, one row per change
+- [DocxTables](https://docxtables.businessutil.com/) - Pull every table from many Word .docx files into one Excel workbook
+- [DQF Clock](https://dqfclock.businessutil.com/) - Turn a fleet's driver list into a due-date table and a reminder calendar file
+- [DVD-VR VRO Splitter](https://vrosplit.businessutil.com/) - Split a DVD recorder VR\_MOVIE.VRO into one .mpg per recording, with its real date
+- [Energy Back Bill Check](https://ukbackbill.businessutil.com/) - Check which energy bill periods a 12-month back bill can charge
+- [EU261 Claim Letter](https://eu261.businessutil.com/) - Work out your EU261 flight compensation and get a claim letter to the airline
+- [EUDR GeoJSON](https://eudrgeojson.businessutil.com/) - Turn plot coordinates into a checked EUDR GeoJSON file
+- [ExamView to Word](https://examviewdocx.businessutil.com/) - Convert ExamView .bnk and .tst files to Word with the answer key
+- [Federal Grant Budget MTDC and Indirect Cost](https://grantmtdc.businessutil.com/) - Get the MTDC base and the 15% indirect cost of a federal grant budget
+- [FileMaker .fp5 to CSV Converter](https://fmpoldcsv.businessutil.com/) - Open an old FileMaker Pro .fp3 or .fp5 database and save every record as CSV
+- [Flight Duty Period Checker](https://fdp117.businessutil.com/) - Check every pilot duty assignment against 14 CFR 117 Table B from a CSV
+- [Flipbook Print](https://flipbookprint.businessutil.com/) - Turn a video into a printable flipbook
+- [Flipchart to PDF](https://flipchartpdf.businessutil.com/) - Convert ActivInspire .flipchart files to PDF, page by page
+- [Florida Condo Deadline Planner](https://flcondo718.businessutil.com/) - Plan Florida condo budget, milestone and reserve study deadlines from a CSV
+- [Florida Deposit Return Planner](https://fldeposit.businessutil.com/) - Plan Florida security deposit return and claim deadlines for every move-out from a CSV
+- [Florida Lien Deadline Planner](https://flliendeadline.businessutil.com/) - Plan Florida notice to owner and claim of lien deadlines for every job from a CSV
+- [Forklift Operator Check](https://forkliftval.businessutil.com/) - Check forklift operator evaluation dates from a CSV
+- [Form Labels](https://formlabels.businessutil.com/) - Add accessible labels to tagged PDF form fields
+- [FormCopy](https://formcopy.businessutil.com/) - Duplicate fillable PDF pages with independent fields
+- [Freight Claim Letter](https://freightclaim.businessutil.com/) - Get your freight claim deadlines, a claim check and a Carmack claim letter
+- [FSMA 204 Sheet](https://fsma204sheet.businessutil.com/) - Turn your receiving and shipping log into an FDA sortable traceability sheet
+- [Gadgetbridge Daily CSV](https://gbridgecsv.businessutil.com/) - Turn a Gadgetbridge database into a daily CSV of steps and heart rate
+- [Good Faith Estimate Dispute Check](https://gfedispute.businessutil.com/) - Compare your Good Faith Estimate with the bill and see if you can dispute it
+- [GoPro GPS Track](https://gpmfgpx.businessutil.com/) - Turn GoPro MP4 telemetry into a GPX track
+- [GoPro HiLight Tag Extractor](https://hilighttags.businessutil.com/) - List the HiLight tags of your GoPro videos as a CSV and YouTube chapters
+- [Hazardous Waste Clock](https://hwaccum.businessutil.com/) - Count hazardous waste accumulation days from a CSV
+- [HIPAA Breach Notice Log](https://hipaabreachlog.businessutil.com/) - Plan HIPAA breach notice deadlines and the HHS log from a CSV of incidents
+- [HLP to PDF](https://hlppdf.businessutil.com/) - Open old .hlp manuals on Windows 10 and 11: convert HLP to PDF
+- [ICQ Chat History Reader](https://icqdat.businessutil.com/) - Open old ICQ history .dat and .idx files and save every chat as HTML, TXT and CSV
+- [ICS to Excel](https://icsexcel.businessutil.com/) - Convert calendar .ics files to Excel rows
+- [IFTA CSV](https://iftacsv.businessutil.com/) - Turn a quarter of IFTA trip and fuel rows into the Virginia IFTA upload CSV
+- [Indemnización Despido Check](https://esdespido.businessutil.com/) - Calculate dismissal pay for a Spanish staff list and check the collective threshold
+- [Inheritance Tax Deadline](https://ihtdeadline.businessutil.com/) - Work out the Inheritance Tax deadline, late interest and instalment dates
+- [Insta360 GPS Track](https://insvgpx.businessutil.com/) - Turn Insta360 video files into a GPX track and CSV
+- [iPod iTunesDB Rebuilder](https://ipodrebuild.businessutil.com/) - Rebuild the track list of an old iPod from its iTunesDB file
+- [IRMAA27](https://irmaa27.businessutil.com/) - Estimate what an SSA-44 request saves on your 2027 Medicare surcharge, by tier, month and year
+- [iTunes Library Reader](https://itlopen.businessutil.com/) - Read your iTunes Library.itl and save tracks and playlists to CSV
+- [IWB to PDF](https://iwbpdf.businessutil.com/) - Convert .iwb whiteboard files to PDF, one page per slide
+- [Kik Chat to PDF](https://kikopen.businessutil.com/) - Read your Kik chats from kik.sqlite, one PDF per chat
+- [Kindle Clippings Sorter](https://kindleclip.businessutil.com/) - Sort your Kindle highlights by book, in your browser
+- [Kodi Watched Export](https://kodiwatched.businessutil.com/) - Turn your Kodi MyVideos database into a watched list in CSV
+- [Library Relink to M3U](https://libraryrelink.businessutil.com/) - Rebuild your iTunes or Music playlists for a moved music folder
+- [LinkPurge](https://linkpurge.businessutil.com/) - Remove external links from an Excel workbook when Break Link does nothing
+- [LOAD220](https://load220.businessutil.com/) - Work out the existing load from a year of utility data under NEC 220.87 and check the new loads against the service
+- [Lockout Inspection Dates](https://loto147.businessutil.com/) - Check lockout procedure inspection dates from a CSV
+- [LogbookConv](https://logbookconv.businessutil.com/) - Convert your pilot logbook CSV between apps, with the totals checked
+- [Mac Floppy Image Extractor](https://machfsopen.businessutil.com/) - Open an old Mac floppy image and get its folders and files as a ZIP
+- [MADEPOSIT](https://madeposit.businessutil.com/) - Work out the Massachusetts security-deposit interest owed to each tenant, with the yearly statement
+- [Maryland Deposit Return Planner](https://mddeposit.businessutil.com/) - Plan Maryland security deposit caps, 45-day returns, interest and itemized lists for every move-out from a CSV
+- [Maryland Lien Deadline Planner](https://mdlien.businessutil.com/) - Plan Maryland subcontractor notice and lien petition deadlines for every job from a CSV
+- [Minnesota Deposit Return Planner](https://mndeposit.businessutil.com/) - Plan Minnesota security deposit returns, interest and statements for every move-out from a CSV
+- [Miranda Chat History Exporter](https://mirandadat.businessutil.com/) - Open a Miranda IM profile .dat and save every chat as HTML, TXT and CSV
+- [Missouri Deposit Return Planner](https://modeposit.businessutil.com/) - Plan Missouri security deposit returns and the 30-day deadline for every move-out from a CSV
+- [Missouri Lien Statement Planner](https://molien.businessutil.com/) - Plan the Missouri mechanics' lien statement deadline for every job from a CSV
+- [Money Claim Interest](https://ukclaimint.businessutil.com/) - Work out 8% interest on an unpaid debt and build a letter of claim
+- [MTD Client Checker](https://ukmtdlist.businessutil.com/) - Sort your clients by Making Tax Digital start date
+- [Multisim to PDF](https://ms14pdf.businessutil.com/) - Open a Multisim .ms14 file and save the circuit as PDF
+- [NY Deposit Letter](https://nydeposit.businessutil.com/) - Make a New York security deposit demand letter with the 14-day deadline worked out
+- [NyUniform: NY Hospitality Uniform Maintenance Pay Owed](https://nyuniform.businessutil.com/) - Work out the uniform maintenance pay owed for each week in New York restaurants and hotels
+- [O2Ring Night Reader](https://o2ringvld.businessutil.com/) - Read your O2Ring overnight file as a CSV and SpO2 night chart
+- [OCR Fix](https://ocrfix.businessutil.com/) - Strip a broken invisible OCR text layer from a scanned PDF
+- [OfficeXray](https://officexray.businessutil.com/) - Why this Office file is so heavy
+- [OMNIC SPA to CSV](https://spacsv.businessutil.com/) - Convert Thermo OMNIC .spa FTIR spectra to CSV and PNG plots
+- [Ontario Severance Calculator](https://onesa.businessutil.com/) - Work out Ontario termination pay, severance pay and vacation pay under the ESA
+- [Oregon Child Care Ratio Checker](https://orchildratio.businessutil.com/) - Check every Oregon child care room and time slot against the mixed-age ratio table
+- [Osmo Action GPS](https://osmogpx.businessutil.com/) - Get the GPS track out of DJI Osmo Action videos as GPX and CSV
+- [PageNumeral](https://pagenumeral.businessutil.com/) - Add Roman numeral front-matter page numbers to a PDF, then restart the body at 1
+- [Pallet Layer Planner](https://palletlayer.businessutil.com/) - Pallet load pattern planner: boxes per layer, layers, weight and cube
+- [Palm Memo Reader](https://palmpdb.businessutil.com/) - Read your old Palm MemoDB.pdb memos as a CSV and a text file
+- [Paradox Table Reader](https://paradoxdb.businessutil.com/) - Open a Paradox .DB table and save its records as CSV and HTML
+- [Part 135 Flight Time Checker](https://part135time.businessutil.com/) - Check Part 135 crew flight logs against 14 CFR 135.267 from a CSV
+- [PdfFormsCSV](https://pdfformscsv.businessutil.com/) - Combine filled PDF forms into one CSV, one row per form
+- [PDO to PDF](https://pdopdf.businessutil.com/) - Open Pepakura .pdo files and print them as PDF
+- [Periodic Inspection Due Dates](https://periodicinsp.businessutil.com/) - Check periodic inspection due dates from a fleet CSV
+- [Pilot Recency Checker](https://pilotrecency.businessutil.com/) - Check pilot passenger and instrument currency per 14 CFR 61.57 from a logbook CSV
+- [Pipefit Offset Calculator](https://pipefit.businessutil.com/) - Offset, rolling offset and cut lengths in feet, inches and fractions
+- [Polar .hrm Converter](https://polarhrm.businessutil.com/) - Turn an old Polar .hrm session file into a CSV and a TCX
+- [Positive Pay File](https://positivepay.businessutil.com/) - Turn a check register CSV into a bank Positive Pay issued-check file
+- [Postal Entry](https://postalentry.businessutil.com/) - Turn a month of postal shipments into the CBP postal entry spreadsheet, with row checks
+- [Power Tab to PDF](https://ptbpdf.businessutil.com/) - Convert Power Tab .ptb files to printable PDF tabs
+- [Procreate to PNG](https://procreatepng.businessutil.com/) - Open Procreate .procreate files as PNG
+- [PS2 Save Opener](https://ps2saveopen.businessutil.com/) - Open a PS2 .psu save file and get its files, each under its own name
+- [QGD to CSV](https://qgdcsv.businessutil.com/) - Convert Shimadzu GC-MS .qgd files to CSV, with the chromatogram plot
+- [QOZ Gain Calculator](https://qozgain.businessutil.com/) - Work out the deferred gain to include on 31 December 2026 for each Qualified Opportunity Fund investment
+- [QuizRelay](https://quizrelay.businessutil.com/) - Convert Moodle XML to Canvas QTI with media
+- [Radiation Dose Totals](https://raddose.businessutil.com/) - Yearly radiation dose totals per worker against 10 CFR 20.1201, from a CSV
+- [Restricted Pesticide Record Checker](https://rupvalid.businessutil.com/) - Check restricted-use pesticide records against 7 CFR 110.3 from a CSV
+- [Right to Work Follow-up and Records Schedule](https://rtwlog.businessutil.com/) - Work out each right-to-work follow-up date and when the copies can be destroyed, from your staff CSV
+- [RRP Lead-Safe Job Records](https://rrprecords.businessutil.com/) - Check each EPA lead-safe renovation job record for missing items and keep dates
+- [RTFD Word](https://rtfdword.businessutil.com/) - Convert RTFD to Word with images
+- [SBA Size Standard Test](https://sbasize.businessutil.com/) - SBA size test: average employees with affiliates from a CSV
+- [ScrivRescue](https://scrivrescue.businessutil.com/) - Turn a Scrivener project into a Word file and Markdown, in binder order
+- [SDLT Surcharge Refund Check](https://sdltrefund.businessutil.com/) - Check if your SDLT surcharge can be refunded
+- [Sea719S](https://sea719s.businessutil.com/) - Add up your sea service per vessel, with the overlaps flagged
+- [Seafarer Rest Checker](https://restrest46.businessutil.com/) - Check seafarer rest logs against 46 CFR 15.1111 from a CSV
+- [Section 13 Rent Increase Check](https://s13rentcheck.businessutil.com/) - Check a Section 13 rent increase notice and build your tribunal evidence pack
+- [Section 8 Notice Date Check](https://section8uk.businessutil.com/) - Check the earliest court date for a Section 8 notice in England
+- [Serato Crates to Rekordbox](https://seratocrates.businessutil.com/) - Convert Serato crates to a Rekordbox XML, CSV, M3U8 and printable tracklists
+- [Sheet Merge](https://sheetmerge.businessutil.com/) - Merge two edited XLSX copies using their original workbook
+- [SMART Notebook to PDF](https://smartnbpdf.businessutil.com/) - Convert SMART Notebook .notebook files to PDF, one page per slide
+- [Stair Cut Sheet](https://stairfrac.businessutil.com/) - Stair stringer calculator in feet, inches and fractions, with a printable cut sheet
+- [StuffIt .sit Unpacker](https://sitopen.businessutil.com/) - Open a classic Mac StuffIt .sit archive and get its folders, files and an index as a ZIP
+- [Tagged Outline](https://taggedoutline.businessutil.com/) - Create PDF bookmarks from tagged headings
+- [Tasks Move for Todoist](https://tasksmove.businessutil.com/) - Google Tasks and VTODO .ics files to a Todoist import CSV
+- [Teen Work Hours Checker](https://teenhours.businessutil.com/) - Check 14 and 15 year old shifts against the federal work-hour and time limits
+- [TeleDisk .TD0 Floppy Image Reader](https://td0open.businessutil.com/) - Read a TeleDisk .td0 floppy image sector by sector
+- [TEN Planner 2027](https://tenplanner27.businessutil.com/) - Check your 2027 TEN limits and deadlines
+- [Tesla SEI Track](https://teslasei.businessutil.com/) - Turn Tesla dashcam clips into a GPX track and CSV
+- [TextPlate](https://textplate.businessutil.com/) - Convert small rich-black PDF text to 100% K
+- [Things 3 Export](https://thingsout.businessutil.com/) - Turn your Things 3 database into CSV, Markdown and JSON
+- [Thunderbird Address Book Opener](https://mabopen.businessutil.com/) - Open a Thunderbird address book as a CSV table
+- [Title IV Return Calculator](https://r2t4.businessutil.com/) - Calculate the Title IV return of aid for every withdrawn student from a CSV
+- [TomTom .ttbin Converter](https://ttbinrun.businessutil.com/) - Turn a TomTom .ttbin watch file into a GPX, a TCX and a CSV
+- [TX Deposit Letter](https://txdeposit.businessutil.com/) - Make a Texas security deposit demand letter with the 30-day deadline worked out
+- [UK Redundancy Pay Batch](https://ukredundancy.businessutil.com/) - Work out statutory redundancy pay for a whole staff list
+- [Unfair Dismissal Date Check](https://uksixmonth.businessutil.com/) - Check 6-month unfair dismissal service from 1 January 2027
+- [UPS Additional Handling Check](https://upsahcheck.businessutil.com/) - Flag which UPS packages pay Additional Handling or Large Package, with billable weight, from your package list
+- [US Flight Refund Letter](https://usflightrefund.businessutil.com/) - Work out your US airline refund under 14 CFR Part 260 and get a refund letter
+- [Virginia Deposit Return Planner](https://vadeposit.businessutil.com/) - Plan Virginia security deposit returns and the 45-day deadline for every move-out from a CSV
+- [Virginia Lien Deadline Planner](https://valien.businessutil.com/) - Plan Virginia mechanic's lien deadlines for every job from a CSV
+- [WA Deposit Letter](https://wadeposit.businessutil.com/) - Make a Washington security deposit demand letter with the 30-day deadline worked out
+- [WA Flood Disclosure](https://waflooddisc.businessutil.com/) - WA Flood Disclosure Packet
+- [Washington Lien Deadline Planner](https://walien.businessutil.com/) - Plan Washington claim of lien, notice and foreclosure deadlines for every job from a CSV
+- [Winamp Library Reader](https://ndeopen.businessutil.com/) - Read Winamp main.dat and save your tracks, play counts and ratings to CSV
+- [WordCompat](https://wordcompat.businessutil.com/) - Which Word files use an old compatibility mode
+- [WordForms](https://wordforms.businessutil.com/) - Export filled Word form fields from many .docx files to one table
+- [WordGrid Batch](https://wordgridbatch.businessutil.com/) - Turn many word lists into printable word searches and answer keys
+- [WordStar to Word](https://wsdocx.businessutil.com/) - Open old WordStar files in Word
+- [Xero Budget Roll-up by Tracking Category](https://budgetroll.businessutil.com/) - Roll up Xero budgets from each tracking category into one master budget
+- [XlsxComments](https://xlsxcomments.businessutil.com/) - Excel comments and replies to one table
+- [XlsxPics](https://xlsxpics.businessutil.com/) - Save every picture in an Excel workbook, named by its cell
+- [XlsxTextCsv](https://xlsxtextcsv.businessutil.com/) - Excel to CSV, IDs and zeros intact
+
+## IT and admin exports
+
+- [AppExit](https://rocketexit.businessutil.com/) - Prepare an exported web project to move to your own host
+- [AuditFlat](https://auditflat.businessutil.com/) - Microsoft 365 audit log: AuditData to columns
+- [AutopilotHash](https://autopilothash.businessutil.com/) - Autopilot hardware hash merge and batch split
+- [Confluence XML](https://confluencexml.businessutil.com/) - Confluence XML export to pages
+- [DBX Mail Opener](https://dbxopen.businessutil.com/) - Open an Outlook Express .dbx mailbox and save each email as .eml
+- [DefenderCVE](https://defendercve.businessutil.com/) - Defender export to CVE sheet
+- [EntraBulkFill](https://entrabulkfill.businessutil.com/) - Entra bulk create users CSV from any spreadsheet
+- [EntraSecrets](https://entrasecrets.businessutil.com/) - Entra app secrets expiry list and calendar
+- [EntraStale](https://entrastale.businessutil.com/) - Entra stale users and devices list
+- [Eudora .mbx Converter (mailbox and .toc to mbox)](https://eudorambx.businessutil.com/) - Open Eudora .mbx mailboxes and .toc files and save the mail as an mbox and a CSV
+- [FedRampOam](https://fedrampoam.businessutil.com/) - Nessus scan CSV to FedRAMP POA&M rows
+- [GitHubUsage](https://githubusage.businessutil.com/) - GitHub billing usage pivot
+- [GitLab Issues Workload Report](https://gitlabload.businessutil.com/) - GitLab issue workload by assignee
+- [IamCredSheet](https://iamcredsheet.businessutil.com/) - IAM credential report to risk sheet
+- [Jira Release Notes](https://jirareleases.businessutil.com/) - Jira release notes by version
+- [Jira Sprint Velocity Report](https://sprintvelocity.businessutil.com/) - Jira sprint velocity from issue CSV
+- [Jira Time in Status](https://jiratimeinstatus.businessutil.com/) - Jira time in status, per issue
+- [Jira Worklog Report](https://jiraworklog.businessutil.com/) - Jira hours by epic, person and week
+- [JiraPermCSV](https://jirapermcsv.businessutil.com/) - Jira permission scheme to audit CSV
+- [K8sInventory](https://k8sinventory.businessutil.com/) - Kubernetes manifests to container inventory
+- [LicenseTrim](https://licensetrim.businessutil.com/) - Find unused Microsoft 365 licenses
+- [MailboxQuota](https://mailboxquota.businessutil.com/) - Find mailboxes near their quota
+- [Mattermost CSV](https://mattermostcsv.businessutil.com/) - Mattermost export to channel CSV
+- [Mbox Attachment Dates](https://mboxattachdates.businessutil.com/) - Take every attachment out of an mbox file, named by email date
+- [MBOX to PDF](https://mboxpdf.businessutil.com/) - Turn an MBOX mailbox into readable PDFs, in your browser
+- [NameAudit](https://nameaudit.businessutil.com/) - Find names OneDrive will reject
+- [NessusXlsx](https://nessusxlsx.businessutil.com/) - Nessus scans to one Excel table
+- [NewmanCSV](https://newmancsv.businessutil.com/) - Newman run results to CSV
+- [OpenAPI to Excel](https://openapixlsx.businessutil.com/) - OpenAPI and Swagger endpoints to Excel
+- [Outlook Autocomplete List Reader](https://outlookauto.businessutil.com/) - Turn your Outlook autocomplete file into a CSV and vCard of remembered addresses
+- [Outlook File Reader](https://ostopen.businessutil.com/) - Open an Outlook .pst or .ost file without Outlook and export its messages
+- [Outlook Mac Mail Opener](https://olmopen.businessutil.com/) - Open an Outlook for Mac .olm file and export its mail as .eml files
+- [Outlook MSG to PDF](https://msgpdf.businessutil.com/) - Convert Outlook .msg emails to PDF and extract their attachments, in your browser
+- [PenFindSheet](https://penfindsheet.businessutil.com/) - Burp and ZAP findings in one sheet
+- [RuleSheet](https://rwzrules.businessutil.com/) - Outlook rules file to a readable table
+- [SbomSheet](https://sbomsheet.businessutil.com/) - SBOM components and licenses to Excel
+- [SiteStorage](https://sitestorage.businessutil.com/) - SharePoint site storage ranking from CSV
+- [TfStateSheet](https://tfstatesheet.businessutil.com/) - Terraform state resources in one table
+- [TicketArchive](https://ticketarchive.businessutil.com/) - Read a Zendesk export with every comment
+- [TraceSplit](https://tracesplit.businessutil.com/) - Message trace CSV: one row per recipient, split by sender or status
+
+## Online shops and payouts
+
+- [Amazon Order History](https://amazonorders.businessutil.com/) - Amazon order history: spending and refunds
+- [ApplePayout](https://applepayout.businessutil.com/) - Break an App Store payout down by currency and country, and reconcile it to the deposit
+- [BookingsTSV](https://bookingstsv.businessutil.com/) - Turn Bookings exports into reports
+- [FIFO COGS](https://fifocogs.businessutil.com/) - Cost each sale with FIFO lots
+- [Form1099KBridge](https://form1099kbridge.businessutil.com/) - Match your 1099-K to your sales export
+- [Kindle Hours Recap](https://kindlehours.businessutil.com/) - Turn your Amazon Kindle data into a year of reading hours
+- [PayoutMatch](https://payoutmatch.businessutil.com/) - Match each bank deposit to its Airbnb payout and the reservations inside it
+- [RefundProof](https://refundproof.businessutil.com/) - Check refund claim photos for editing traces, cloned areas and missing metadata
+- [ShopFeed](https://shopfeed.businessutil.com/) - Turn a Shopify product export into Google Merchant and Meta catalog feeds
+- [Shopify Net Sales by SKU](https://shopnetsku.businessutil.com/) - Turn a Shopify orders export into net sales per SKU
+- [ShopifyJournal](https://shopifyjournal.businessutil.com/) - Turn each Shopify payout into one balanced journal entry for QuickBooks
+- [SqspShop](https://sqspshop.businessutil.com/) - Turn a Squarespace product export into a Shopify import file
+- [Tip Pool Check](https://tippoolcheck.businessutil.com/) - Split a tip pool by hours or points and flag payouts that break the tip rules
+- [WorkMailMbox](https://workmailmbox.businessutil.com/) - Turn an Amazon WorkMail mailbox export into one mbox per folder, one .eml per message and an index
+
+## Bank and payment files
+
+- [ABACheck](https://abacheck.businessutil.com/) - Check and repair an ABA bulk payment file before the bank rejects it
+- [Banesco payroll TXT](https://banescord.businessutil.com/) - Spreadsheet to Banesco bulk payment TXT (Dominican Republic)
+- [CAMREC to MP4](https://camrecmp4.businessutil.com/) - Convert Camtasia .camrec recordings to MP4
+- [CodaCSV](https://codacsv.businessutil.com/) - Convert Belgian CODA bank statements to a clean CSV
+- [CPA-005 File Checker](https://cpa005.businessutil.com/) - Check a CPA-005 direct deposit file, or build one from your payee list
+- [Domiciliation](https://domiciliation.businessutil.com/) - Turn your member list into a Belgian SEPA direct debit file
+- [Incasso](https://incasso.businessutil.com/) - Turn your member list into a SEPA incasso file for your Dutch bank
+- [LastschriftSEPA](https://lastschrift.businessutil.com/) - Turn your member list into a SEPA direct debit file for your German bank
+- [LedgerClean](https://ledgerclean.businessutil.com/) - Give OFX/QFX transactions stable, re-import-safe FITIDs
+- [Palm Desktop Converter](https://palmdba.businessutil.com/) - Open your Palm Desktop calendar and contacts as ICS, VCF and CSV
+- [Prelevement](https://prelevement.businessutil.com/) - Turn your member list into a SEPA direct debit file for your French bank
+- [RemesaSEPA](https://remesasepa.businessutil.com/) - Turn your member spreadsheet into a SEPA direct debit file for your bank
+- [SEPA Ireland](https://sepaireland.businessutil.com/) - Turn your member list into a SEPA Direct Debit file for your Irish bank
+- [StatementCSV](https://statementcsv.businessutil.com/) - Convert MT940 and camt.053 bank statements to a clean CSV
+- [UK Student Visa Funds Check](https://ukvisafunds.businessutil.com/) - Test your bank statement against the Student visa 28-day rule
+
+## US payroll and state wage files
+
+- [Alaska Single-Filer Wage CSV](https://akwage.businessutil.com/) - Build the Alaska single-filer wage CSV from a payroll CSV, with row checks
+- [Arkansas W-2 File](https://arw2.businessutil.com/) - Build and check the Arkansas W-2 EFW2 file
+- [Arkansas Wage File](https://ar209b.businessutil.com/) - Arkansas AR209B.TXT wage file, built from payroll
+- [AWPayrollXML](https://awpayrollxml.businessutil.com/) - Payroll CSV to AASHTOWare Payroll XML
+- [BC and Alberta Holiday Pay](https://caholidaypay.businessutil.com/) - Work out BC and Alberta holiday pay from a daily wage log
+- [BIK Payrolling 2027](https://ukbikpayroll.businessutil.com/) - Check which benefits must be payrolled from April 2027 and the amount per payroll
+- [CA DE 9C Wage CSV Builder](https://cade9c.businessutil.com/) - Build the CA DE 9C wage CSV
+- [CA Healthcare Wage Check](https://cahealthwage.businessutil.com/) - Check hourly rates against the California health care minimum
+- [California SDI 2027 Check](https://casdi2027.businessutil.com/) - Check California SDI withheld and ETT due for each employee in 2027 payroll
+- [Cesantias Payroll Check](https://cocesantias.businessutil.com/) - Check cesantías and interest on cesantías for a whole Colombian payroll from a CSV
+- [COFAMLI](https://cofamli.businessutil.com/) - Colorado FAMLI wage report upload CSV
+- [Columbus W-2 Fixed-Width Builder](https://columbusw2.businessutil.com/) - Build the W-2 text file for Columbus, Ohio
+- [Commuter Benefit Limit 2027](https://transitcap2027.businessutil.com/) - Find commuter benefits over the 2027 monthly transit and parking limits
+- [CT myconneCT W-2 and 1099-NEC CSV Builder](https://ctw2csv.businessutil.com/) - Build the myconneCT W-2 or 1099-NEC upload CSV
+- [CTSick2027](https://ctsick2027.businessutil.com/) - Build Connecticut paid sick leave balances from a timesheet CSV
+- [DeferralCap](https://deferral2027.businessutil.com/) - Which 2027 deferrals will exceed the limit?
+- [DEPFML](https://depfml.businessutil.com/) - Build and check the Delaware PFML quarterly wage report CSV before you upload it
+- [eCPRXML](https://caecprxml.businessutil.com/) - California certified payroll CSV to DIR eCPR XML
+- [EldMiles](https://eldmiles.businessutil.com/) - Turn an ELD file into miles per state and province per quarter
+- [ExemptFloor](https://exemptfloor.businessutil.com/) - Check which salaried staff in California and Washington fall below the 2027 exempt floor
+- [FlRt6](https://flrt6.businessutil.com/) - Florida RT-6 payroll CSV to DOR import file
+- [FMLA Leave Tracker](https://fmlaleave.businessutil.com/) - Check FMLA eligibility and weeks of leave used for every employee from a CSV
+- [Form 941 Deposit Checker](https://f941dep.businessutil.com/) - Check Form 941 deposit due dates and late deposits from a payroll CSV
+- [FutaCredit](https://futacredit.businessutil.com/) - Compute 2026 FUTA and the California credit reduction from a payroll CSV
+- [GAITWSWAGE](https://gaitwswage.businessutil.com/) - Build and check the Georgia quarterly wage file before you upload it to ITWS
+- [Garnishment Limit Check](https://garnishcap.businessutil.com/) - Check the federal wage garnishment limit on each pay stub and print a PDF
+- [Georgia G-1003 and W-2 Builder](https://gag1003.businessutil.com/) - Build the Georgia G-1003 and W-2 files
+- [Hawaii W-2 File](https://hiw2.businessutil.com/) - Build the Hawaii EFW2 file for your W-2s from a payroll CSV, with row checks
+- [HolidayAccrual](https://holidayaccrual.businessutil.com/) - Check 12.07% holiday accrual and rolled-up pay for irregular-hours staff from a payroll CSV
+- [Hospital880](https://hospital880.businessutil.com/) - Check 8-and-80 overtime owed to hospital and nursing staff from a timeclock CSV
+- [Illinois EPRC Employee Import Checker](https://ileprccheck.businessutil.com/) - Build the IDOL EPRC employee import file
+- [InWage](https://inwage.businessutil.com/) - Build Indiana's wage file in the 2027 layout
+- [Kentucky W-2 File](https://kyw2.businessutil.com/) - Build and check the Kentucky W-2 EFW2 file
+- [Long-Term Part-Time Check](https://ltptcheck.businessutil.com/) - Which part-time employees must get 401(k) deferral rights?
+- [Lytro to JPG](https://lytropano.businessutil.com/) - Open Lytro .lfp light field pictures as JPG
+- [Maine W-2 File](https://mew2.businessutil.com/) - Build and check the Maine W-2 EFW2 file
+- [Maryland FAMLI 2027 Check](https://mdleave2027.businessutil.com/) - Work out each employee's 2027 Maryland FAMLI withholding and employer share
+- [Maryland UI Wage File](https://mdwage.businessutil.com/) - Build the Maryland unemployment wage file (CSV) from a payroll CSV, with row checks
+- [MDFAMLI](https://mdfamli.businessutil.com/) - Build and check the Maryland FAMLI quarterly wage report file before you upload it
+- [MealAudit](https://mealaudit.businessutil.com/) - Check California meal and rest premiums from a punch CSV
+- [MEI 2027 Payroll Check](https://esmei.businessutil.com/) - Compare MEI and the solidarity quota of a Spanish payroll for 2026 and 2027
+- [Minnesota W-2 Simple File Builder](https://mnsimplew2.businessutil.com/) - Build the Minnesota W-2 simple file
+- [MinWage2027](https://minwage2027.businessutil.com/) - Check payroll against 2027 state minimum wages
+- [Mississippi W-2 File](https://msw2.businessutil.com/) - Build the Mississippi W-2 file for TAP
+- [MoWageTab](https://mowagetab.businessutil.com/) - Build Missouri's quarterly wage tab file from a payroll CSV
+- [MTWAGE](https://mtwage.businessutil.com/) - Montana UI wage import file, checked
+- [MyTax Illinois W-2 CSV Builder](https://ilw2csv.businessutil.com/) - Build the MyTax Illinois W-2 CSV
+- [NC New Hire File](https://ncnewhire.businessutil.com/) - Build the North Carolina new-hire file from a CSV of hires, field by field
+- [NC SUITS Wage Report Builder](https://ncsuits.businessutil.com/) - Build the NC DES SUITS wage report
+- [NJ Payroll 2027 Check](https://njpayroll2027.businessutil.com/) - Check New Jersey worker payroll contributions for every pay period in 2027
+- [NJ WR-30 File](https://njwr30.businessutil.com/) - New Jersey WR-30 wage report file, built and checked
+- [Noise Dose Calculator](https://noisedose.businessutil.com/) - Compute OSHA noise dose and 8-hour TWA for every worker from a CSV
+- [North Carolina W-2 File](https://ncw2.businessutil.com/) - Build and check the North Carolina W-2 file for eNC3
+- [NY PFL 2027 Check](https://nypfl2027.businessutil.com/) - Check New York Paid Family Leave contributions for every pay period in 2027
+- [NyCertPayrollXml](https://nycprxml.businessutil.com/) - Turn a weekly payroll CSV into the NY DOL certified payroll XML upload file
+- [NySpread](https://nyspread.businessutil.com/) - Check NY hospitality spread-of-hours and call-in pay from a punch CSV
+- [Ohio W-2 File](https://ohw2.businessutil.com/) - Build the Ohio W-2 upload file for OH\|TAX
+- [Oklahoma Wage File](https://okwage.businessutil.com/) - Oklahoma OESC quarterly wage file, built and checked
+- [Oregon iWire W-2 and 1099 Spreadsheet Builder](https://oriwire.businessutil.com/) - Build the Oregon iWire spreadsheet for W-2 and 1099-NEC
+- [PA myPATH W-2 and REV-1667 Builder](https://parev1667.businessutil.com/) - Build the PA W-2 and REV-1667 files
+- [Registro Jornada Check](https://esjornada.businessutil.com/) - Check a Spanish timeclock file against the working-time limits
+- [RegularRate](https://regularrate.businessutil.com/) - Recalculate overtime when a bonus raises the regular rate
+- [SickAccrual](https://sickaccrual.businessutil.com/) - Audit Washington and Oregon paid sick leave balances from an hours CSV
+- [Social Security Cap 2027](https://ssbase2027.businessutil.com/) - Find where Social Security tax should stop and Additional Medicare should start in 2027 payroll
+- [South Carolina W-2 File](https://scw2.businessutil.com/) - Build the South Carolina W-2 file for MyDORWAY
+- [SplitShift](https://splitshift.businessutil.com/) - Check California split-shift premiums and reporting-time pay from a timeclock CSV
+- [SS Lump Sum Election](https://sslumpsum.businessutil.com/) - Compare Social Security back pay taxed the regular way or with the lump-sum election
+- [Virginia W-2 File](https://vaw2.businessutil.com/) - Build and check the Virginia W-2 text file
+- [W2Box12](https://w2box12.businessutil.com/) - Assign W-2 box 12 codes from payroll
+- [WA Paid Leave 2027 Check](https://wapfml2027.businessutil.com/) - Check Washington Paid Family and Medical Leave premiums for 2027 pay dates
+- [WAPFLCHECK](https://wapflcheck.businessutil.com/) - Washington Paid Leave v8 upload file, checked
+- [WAWAGEIMPORT](https://wawageimport.businessutil.com/) - Washington EAMS wage import file, checked
+- [WH-347](https://wh347.businessutil.com/) - Certified payroll WH-347 from a timesheet CSV
+- [Wisconsin W-2 File](https://wiw2.businessutil.com/) - Build and check the Wisconsin W-2 EFW2 file
+- [Wisconsin Wage File](https://wiwage.businessutil.com/) - Wisconsin DWD quarterly wage and contribution files, built and checked
+
+## US W-2, 1099 and federal filings
+
+- [AlMatBulk](https://almatbulk.businessutil.com/) - Alabama MAT city and county bulk upload file
+- [Backup Withholding Planner](https://bwh3406.businessutil.com/) - Flag 24% backup withholding on each payment from a CSV
+- [Ca592Swift](https://ca592swift.businessutil.com/) - California Form 592 SWIFT CSV builder and checker
+- [CDD-801A File Builder](https://cdd801a.businessutil.com/) - Build your CDD-801A child care file
+- [CtHufImport](https://cthuf.businessutil.com/) - Turn a mileage sheet into the Connecticut Highway Use Fee Schedule 1 import file
+- [Extinguisher Due Dates](https://extinguisherlog.businessutil.com/) - Check fire extinguisher due dates from a CSV
+- [FAC Audit Findings Workbooks Filler](https://facfindings.businessutil.com/) - Fill the three FAC findings workbooks from one findings table
+- [FAC Federal Awards Workbook Filler](https://facsefa.businessutil.com/) - Fill the FAC Federal Awards workbook from your SEFA CSV
+- [FAC Notes to SEFA Workbook Filler](https://facnotes.businessutil.com/) - Fill the FAC Notes to SEFA workbook from a simple CSV
+- [Federal Awards Schedule Builder](https://sefabuild.businessutil.com/) - Build the Schedule of Expenditures of Federal Awards from your awards CSV
+- [firetoiris](https://firetoiris.businessutil.com/) - Turn an old IRS FIRE 1099 file into IRIS CSV upload files
+- [FlCst](https://flcst.businessutil.com/) - Florida CST spreadsheet to DOR import file
+- [Florida ABT Wholesaler Import File Builder](https://flabtimport.businessutil.com/) - Build the Florida ABT annual import text file
+- [Form8027](https://form8027.businessutil.com/) - Form 8027 tip allocation from a CSV
+- [Form8300](https://form8300.businessutil.com/) - Form 8300 cash receipts tracker from CSV
+- [GSA SRP Pipe File](https://gsasrptdr.businessutil.com/) - Invoices spreadsheet to GSA SRP pipe-delimited upload file
+- [HMISCSV](https://hmiscsv.businessutil.com/) - Turn a client spreadsheet into the HUD HMIS CSV ZIP (FY2026)
+- [iris1099](https://iris1099.businessutil.com/) - Turn a vendor payments CSV into the IRS IRIS 1099-NEC upload file
+- [IRS Interest Calculator](https://irsinterest.businessutil.com/) - Work out IRS underpayment interest by quarter, with partial payments
+- [NyHutUpload](https://nyhut.businessutil.com/) - Turn a trip mileage CSV into the New York highway use tax upload file
+- [OSHA Injury Tracking CSV Builder](https://oshaita.businessutil.com/) - Build OSHA 300A and 300/301 CSV files
+- [PA myPATH 1099-NEC Builder](https://pa1099nec.businessutil.com/) - Build the PA 1099-NEC file from vendor payments
+- [PactFile](https://pactfile.businessutil.com/) - PACT Act state reports from one orders CSV
+- [PaFuelSched](https://pafuelcsv.businessutil.com/) - Turn a fuel transactions sheet into the Pennsylvania motor fuel return CSV
+- [PBJ XML](https://pbjxml.businessutil.com/) - Turn a nursing-home timeclock CSV into the CMS PBJ XML file
+- [Portland Metro SHS and Multnomah PFA Reconciliation XML Builder](https://pdxrecon.businessutil.com/) - Build the Portland annual reconciliation XML
+- [SharePolicy Form 8962](https://sharedpolicy.businessutil.com/) - Split a shared 1095-A policy for Form 8962 Part IV, month by month
+- [TL Mileage](https://tlmileage.businessutil.com/) - Turn your Google Maps Timeline into an IRS mileage log
+- [W3Recon](https://w3recon.businessutil.com/) - Reconcile a payroll register to W-3 and the four 2026 Forms 941
+- [WALocationTax](https://walocationtax.businessutil.com/) - Washington sales by location code addendum
+
+## US personal tax calculators
+
+- [AidFileReader](https://aidfilereader.businessutil.com/) - Read your Download My Aid Data file loan by loan, in your browser
+- [Anki Review Recap](https://ankirevlog.businessutil.com/) - Turn your Anki review history into a yearly recap and CSV
+- [AntennaPod Listening History](https://antennapodhist.businessutil.com/) - Turn your AntennaPod database export into a listening recap
+- [AOTC Allocator](https://aotc1098t.businessutil.com/) - Compare the AOTC and Lifetime Learning credit
+- [Bambu Print History Recap](https://bambuprint.businessutil.com/) - Turn your sliced Bambu Studio .gcode.3mf files into a CSV of print time and filament used
+- [BenefitCap](https://benefitcap2027.businessutil.com/) - Which 2027 HSA and FSA deductions exceed?
+- [BootBridge8824](https://bootbridge8824.businessutil.com/) - Form 8824 Part III from closing figures
+- [Browser Year Recap](https://browserwrap.businessutil.com/) - Turn your browser history into a year recap and CSV files
+- [CareSplit](https://carecredit.businessutil.com/) - Compare a dependent care FSA with the 2026 care credit and find the split that keeps more
+- [CarLoanInterest](https://carloaninterest.businessutil.com/) - Check if your car loan interest is deductible in 2026, rule by rule
+- [CharityCap](https://charitycap.businessutil.com/) - See how much of your 2026 cash gifts still counts
+- [Chess PGN Year Recap](https://pgnyear.businessutil.com/) - Turn your chess PGN export into a year recap, a CSV and a poster
+- [ClergyHousing](https://clergyhousing.businessutil.com/) - Clergy housing allowance: excludable part and excess
+- [Disaster Loss 4684 Helper](https://casualty4684.businessutil.com/) - Fill in Form 4684 Section A for a casualty loss from a federally declared disaster
+- [ExcessNIA](https://excessnia.businessutil.com/) - Compute the net income on an excess IRA or HSA contribution before you withdraw it
+- [FBARMAX](https://fbarmax.businessutil.com/) - Max value per foreign account for FBAR and 8938
+- [FEIE330](https://feie330.businessutil.com/) - FEIE 330-day count and prorated limit
+- [FOREIGNHOMEFX](https://foreignhomefx.businessutil.com/) - Foreign home sale gain in US dollars
+- [Form 6252 Installment Sale](https://installsale.businessutil.com/) - Installment sale income by year, Form 6252
+- [Form 6781](https://form6781.businessutil.com/) - Form 6781 lines from your futures CSV
+- [Gift709](https://gift709.businessutil.com/) - Check whether your gifts need Form 709
+- [HomeOffice8829](https://homeoffice8829.businessutil.com/) - Form 8829 line by line, with carryovers
+- [HSALastMonth](https://hsalastmonth.businessutil.com/) - HSA last-month rule and Form 8889 limit
+- [HTS Code Checker](https://htscheck.businessutil.com/) - Check invoice HTS codes against the USITC tariff schedule before you declare
+- [InheritLots](https://inheritlots.businessutil.com/) - Form 8949 for inherited shares
+- [IsoAMT](https://isoamt.businessutil.com/) - Estimate your ISO AMT adjustment
+- [iTunes Year Recap](https://itunesyear.businessutil.com/) - iTunes Wrapped: turn your Library.xml into a 2026 music recap
+- [KiddieTax](https://kiddietax.businessutil.com/) - Compare kiddie tax: Form 8615 or 8814
+- [KoboHours](https://kobohours.businessutil.com/) - Turn your Kobo reading data into a year recap and a highlights export
+- [Loop Habit Year Recap](https://loophabits.businessutil.com/) - Turn your Loop Habit Tracker backup into a year recap
+- [MedicaidHoursLog](https://medicaidhourslog.businessutil.com/) - Log Medicaid community engagement hours and check the 80-hour month
+- [MedWindow](https://medwindow.businessutil.com/) - Find the best 12-month period for your Canadian medical expense credit, and the spouse who should claim it
+- [MissedRmd5329: missed RMD excise tax and Form 5329 Part IX lines](https://missedrmd.businessutil.com/) - Work out the 25% or 10% excise tax on a missed RMD, with the correction deadline and Form 5329 lines
+- [NyEquityDays](https://nyequitydays.businessutil.com/) - NY workday fraction for RSUs and options
+- [Ontario Rent Increase Check](https://onrentcap.businessutil.com/) - Check an Ontario rent increase notice against the 90-day, 12-month and guideline rules
+- [Option basis for Form 8949](https://optionbasis.businessutil.com/) - Cost option assignments into Form 8949
+- [Overcast Listening Recap](https://overcastrecap.businessutil.com/) - Turn your Overcast listening export into a year recap and a CSV
+- [OvertimeLedger](https://overtimeledger.businessutil.com/) - Work out your qualified overtime and the deduction, pay period by pay period
+- [ParentSupport](https://parentsupport.businessutil.com/) - Who can claim your parent: support test, Form 2120 multiple support and the medical deduction
+- [Parking Charge Appeal Dates](https://parkappeal.businessutil.com/) - Check the notice to keeper dates and POPLA deadline on a private parking charge
+- [PhotoRecap](https://photorecap.businessutil.com/) - Turn your photo folder into a year in photos recap and a CSV
+- [Predictability Pay Check](https://fairworkweek.businessutil.com/) - Price late schedule changes under Fair Workweek
+- [PremiumBack 2026](https://premiumback.businessutil.com/) - Reconcile your 2026 ACA premium tax credit month by month, with no repayment cap
+- [PublicSupport](https://publicsupport.businessutil.com/) - Check your public support test for Schedule A Part II
+- [QBI8995](https://qbi8995.businessutil.com/) - Compute your QBI deduction from K-1s
+- [Rental8582](https://rental8582.businessutil.com/) - Track rental loss carryforwards on Form 8582
+- [RetroArchTime Ledger](https://retroarchtime.businessutil.com/) - Add up your RetroArch play time per game, per system and per year
+- [RothGate](https://rothcatch.businessutil.com/) - Check whether your 2027 catch-up must be Roth, and how much you may contribute
+- [RsuBasis](https://rsubasis.businessutil.com/) - Correct RSU and ESPP basis for 8949
+- [SaversCredit](https://saverscredit.businessutil.com/) - Figure your 2026 Form 8880 saver's credit
+- [SearchYear](https://searchyear.businessutil.com/) - Turn your Google search history into a year recap and a CSV
+- [Ski Day GPX Runs](https://skigpx.businessutil.com/) - Split a ski or snowboard GPX track into runs and lifts
+- [SsdiWorkClock 2027](https://ssdiworkclock.businessutil.com/) - Count your SSDI trial work months and see when the 36-month extended period runs
+- [Staking Ledger](https://stakingledger.businessutil.com/) - Staking income ledger with basis lots
+- [Strava Year Recap](https://stravayear.businessutil.com/) - Turn your Strava export into a one-page year recap
+- [Swarm Year Map](https://swarmyear.businessutil.com/) - Turn your Swarm check-ins into a map, a calendar and a year recap
+- [TipsLedger](https://tipsledger.businessutil.com/) - Log your tips and see the deduction left after the cap and the phase-out
+- [TranscriptDecode](https://transcriptdecode.businessutil.com/) - Decode each line of an IRS account transcript in your browser
+- [TruckPerDiem](https://truckperdiem.businessutil.com/) - Count per diem days and the 80% limit for truck drivers from a trips CSV
+- [Wash Sale Scanner](https://washsale.businessutil.com/) - Find wash sales across brokers
+- [Watch Year Recap](https://watchyear.businessutil.com/) - Turn your Apple Health export into a year recap: story images and a poster
+- [Xero Prepayment & Accrual Schedule Journals](https://xeroprepay.businessutil.com/) - Split Xero prepayments and deferred income into monthly journals, with a Manual Journal CSV and a balance check at month end
+- [YTWatch](https://ytwatch.businessutil.com/) - Turn your YouTube watch history into a year recap and a CSV
+
+## EU and UK tax
+
+- [Alloggiati Web TXT builder](https://alloggiati.businessutil.com/) - Turn your guest list into the Alloggiati Web TXT file
+- [Anexo J 8A dividends](https://ptdividendos.businessutil.com/) - Anexo J quadro 8A rows from broker dividend and interest CSVs
+- [Anexo J FIFO](https://ptanexoj.businessutil.com/) - Anexo J quadro 9.2A rows from foreign broker CSVs, FIFO in EUR
+- [Auto-Enrolment Worker Check](https://aecategory.businessutil.com/) - Which workers must be auto-enrolled in a UK pension?
+- [BadDebtVAT: UK bad debt relief schedule](https://baddebtvat.businessutil.com/) - Turn an unpaid invoice list into a UK VAT bad debt relief claim schedule
+- [BADR Sale Timing](https://ukbadr.businessutil.com/) - Compare UK Capital Gains Tax on a business sale before and after the 6 April 2027 BADR change
+- [BikPayroll](https://bikpayroll.businessutil.com/) - Work out UK company car and fuel benefits to payroll from a fleet CSV
+- [ChSlice](https://chslice.businessutil.com/) - Cut the Companies House bulk register to the companies you need, with their controlling persons
+- [CISReconcile](https://cisreconcile.businessutil.com/) - Check CIS deductions against bank payments
+- [CloudExitFee](https://cloudexitfee.businessutil.com/) - Find the cloud egress fees the EU Data Act may no longer let your provider charge
+- [CZ Share Time Test](https://czsharetest.businessutil.com/) - Czech share sales: 3-year test and CZK 100,000 limit
+- [DAC7 XML](https://dac7xml.businessutil.com/) - Turn a seller CSV into DAC7 XML
+- [DE Kleinunternehmer Limit](https://kleingrenze.businessutil.com/) - German Kleinunternehmer limit tracker from a bank CSV
+- [Dividendos Extranjeros ES](https://esdividendos.businessutil.com/) - Foreign dividends and double-tax credit for Spanish Renta
+- [Doh-Div XML Builder](https://sidohdiv.businessutil.com/) - Broker dividend CSV to Doh-Div XML for eDavki
+- [Doh-KDVP XML Builder](https://dohkdvp.businessutil.com/) - Broker CSV to Doh-KDVP XML for eDavki
+- [Doh-Obr XML Builder](https://sidohobr.businessutil.com/) - Interest statement CSV to Doh-Obr XML for eDavki
+- [EE Table 8.2](https://eetable82.businessutil.com/) - Estonian tax return: foreign broker sales for table 8.2
+- [ErsEmi](https://ersemi.businessutil.com/) - Build the HMRC ERS EMI annual return CSV files
+- [FIFO Renta ES](https://fiforenta.businessutil.com/) - Share gains for Spanish tax return
+- [Formulaire 2047 Dividendes](https://fr2047.businessutil.com/) - Foreign broker dividends for the French form 2047 and the 2042
+- [GiftAid](https://giftaid.businessutil.com/) - Build HMRC Gift Aid schedules from your donations
+- [IE Exit Tax Ledger](https://ieexittax.businessutil.com/) - Irish ETF exit tax and deemed disposal
+- [Ireland Leave Check](https://ieleave.businessutil.com/) - Work out Irish annual leave and public holiday benefit from weekly hours
+- [Irish CGT Shares](https://iecgtshares.businessutil.com/) - Irish CGT from broker trades CSV
+- [IrpfCasero](https://irpfcasero.businessutil.com/) - See what you keep after IRPF for each % of rent increase
+- [IxbrlSheet](https://ixbrlsheet.businessutil.com/) - Export tagged figures from UK Companies House accounts (inline XBRL) to one table
+- [KSeF XML](https://ksefxml.businessutil.com/) - Turn an invoice CSV into one KSeF FA(3) XML file per invoice
+- [LibrosRegistro AEAT XLSX Builder](https://librosregistro.businessutil.com/) - Turn your invoice spreadsheet into the AEAT libros registro XLSX
+- [LucidXML](https://lucidxml.businessutil.com/) - Turn a CSV into LUCID XML for the German packaging register
+- [LvCapGains](https://lvcapgains.businessutil.com/) - Latvia capital gains for the DK from broker CSVs
+- [Modelo 10 CSV to XML (Portugal)](https://ptmodelo10.businessutil.com/) - Turn a payments CSV into the Modelo 10 XML file
+- [Modelo 180 CSV to TXT](https://modelo180.businessutil.com/) - Turn landlord CSV into Modelo 180 file
+- [Modelo 182 CSV to TXT](https://modelo182.businessutil.com/) - Turn your donors CSV into the Modelo 182 file
+- [Modelo 190 CSV to TXT](https://modelo190.businessutil.com/) - Turn perceptores CSV into Modelo 190 file
+- [Modelo 193 CSV to TXT](https://modelo193.businessutil.com/) - Turn perceptores CSV into Modelo 193 file
+- [Modelo 296 CSV to TXT](https://modelo296.businessutil.com/) - Turn your non-resident payments CSV into the Modelo 296 file
+- [Modelo 347 CSV to TXT](https://modelo347.businessutil.com/) - Turn your customers and suppliers CSV into the Modelo 347 file
+- [Modelo 349 CSV to TXT](https://modelo349.businessutil.com/) - Turn your intra-EU operations CSV into the Modelo 349 file
+- [Modelo 720 checklist](https://modelo720.businessutil.com/) - Foreign accounts and securities for Modelo 720
+- [NMWCheck](https://nmwcheck.businessutil.com/) - Check National Minimum Wage pay per hour for each pay period from a payroll CSV
+- [NZ Holiday Pay](https://nzholidaypay.businessutil.com/) - Work out NZ public holiday pay and alternative holidays for 2027 under the Holidays Act 2003
+- [OSSReturn](https://ossreturn.businessutil.com/) - Build your EU OSS quarterly VAT return
+- [PayGapUK](https://paygapuk.businessutil.com/) - UK gender pay gap figures from CSV
+- [PayTransparency](https://paytransparency.businessutil.com/) - EU pay gap indicators from payroll CSV
+- [PIT-38 FIFO](https://pit38fifo.businessutil.com/) - PIT-38 gains from foreign broker CSVs, FIFO with NBP rates
+- [Portugal VAT exemption threshold (art. 53)](https://ptivalimite.businessutil.com/) - Portugal VAT exemption: when the art. 53 limit ends it
+- [Publisher File Opener](https://pubopen.businessutil.com/) - Open Microsoft Publisher .pub files without Publisher
+- [Quellensteuer for Anlage KAP](https://dequellensteuer.businessutil.com/) - Foreign withholding tax credit for Anlage KAP (Quellensteuer)
+- [REK-O Builder](https://rekosi.businessutil.com/) - Payee CSV to eDavki REK-O XML for contract fees
+- [Rental Database Planner](https://prsdeadlines.businessutil.com/) - Plan England rental database dates per property, with 28-day deadlines and a checklist
+- [RoD212 Dividends](https://rod212div.businessutil.com/) - Romania D212 foreign dividends and tax credit
+- [RoD212 Gains](https://rod212.businessutil.com/) - Romania D212 gains from a foreign broker
+- [SEF UBL XML](https://rssefubl.businessutil.com/) - Turn an invoice spreadsheet into one SEF UBL 2.1 XML file per invoice
+- [Slovak e-invoice XML](https://skeinvoice.businessutil.com/) - Turn an invoice spreadsheet into UBL 2.1 e-invoice XML for Slovakia
+- [StudentLoanPay](https://studentloanpay.businessutil.com/) - Audit UK student loan payroll deductions
+- [Tabla Modelo 721](https://modelo721.businessutil.com/) - Cripto en exchanges extranjeros: tabla del Modelo 721
+- [UK FTCR for dividends (SA106)](https://ukftcr.businessutil.com/) - UK foreign tax credit on dividends for SA106
+- [UK Late Payment Claim](https://uklatepay.businessutil.com/) - Make a UK late payment demand letter with the interest and fixed sums worked out
+- [UK VAT Cash vs Standard](https://vatcashacc.businessutil.com/) - UK VAT: cash vs standard accounting by quarter
+- [UK VAT Threshold Tracker](https://ukvatreg.businessutil.com/) - UK VAT registration threshold: when you must register
+- [UKCapAllow](https://ukcapallow.businessutil.com/) - UK capital allowances pools from a CSV
+- [UKCbamCheck](https://ukcbamcheck.businessutil.com/) - UK CBAM goods and £50,000 registration check from your import CSV
+- [UkEprRpd](https://ukeprrpd.businessutil.com/) - UK packaging EPR: packaging data CSV and registration CSVs
+- [UKPropAllow](https://ukpropallow.businessutil.com/) - Compare UK rental allowance with actual expenses
+- [UKRevolutCGT](https://revolutcgt.businessutil.com/) - UK share CGT from Revolut statement CSV
+- [Vorabpauschale Check](https://vorabpauschale.businessutil.com/) - Work out the Vorabpauschale per fund for Anlage KAP-INV
+- [XRechnung CSV](https://xrechnungcsv.businessutil.com/) - Turn an invoice spreadsheet into XRechnung 3.0 UBL 2.1 XML for Germany
+- [ZM CSV for BZSt](https://dezm.businessutil.com/) - Turn your invoice export into the ZM CSV import file for the BZSt portal
+
+## Canada tax files
+
+- [GSTHSTQuick](https://gsthstquick.businessutil.com/) - Build your GST/HST Quick Method return
+- [NR4 XML](https://nr4xml.businessutil.com/) - NR4 payments CSV to CRA XML
+- [ROEXml](https://roexml.businessutil.com/) - Payroll CSV to ROE Web bulk upload XML
+- [T4A box 048 XML](https://t4abox048.businessutil.com/) - T4A box 048 payments CSV to CRA XML
+- [T4A-NR XML](https://t4anrxml.businessutil.com/) - T4A-NR payments CSV to CRA XML
+- [T5013 XML](https://t5013xml.businessutil.com/) - Partner allocation CSV to CRA T5013 XML
+- [TFSAExcess](https://tfsaexcess.businessutil.com/) - Monthly TFSA excess and 1% tax for Form RC243
+
+## Latin America tax files
+
+- [Aguinaldo Payroll Check](https://mxaguinaldo.businessutil.com/) - Check aguinaldo, vacation days and prima vacacional for a whole Mexican payroll from a CSV
+- [BPS ATyR payroll file](https://uybps.businessutil.com/) - Payroll spreadsheet to the BPS ATyR nómina file
+- [Carnê-Leão import](https://carneleao.businessutil.com/) - Build Carnê-Leão Web import files from your sheet
+- [CFDI Deducciones](https://cfdideducciones.businessutil.com/) - Audit personal CFDI invoices for 2026 taxes
+- [CFDI to DIOT TXT](https://cfdidiot.businessutil.com/) - CFDI XML to DIOT carga masiva TXT
+- [DGII 606 607 608 TXT](https://dgii606.businessutil.com/) - Spreadsheet to DGII 606, 607 and 608 TXT
+- [DGII 609 TXT](https://dgii609.businessutil.com/) - Spreadsheet to DGII 609 TXT for payments abroad
+- [DIOT carga masiva TXT](https://diottxt.businessutil.com/) - Supplier CSV to DIOT carga masiva TXT
+- [e-CF XML to DGII 606](https://ecfto606.businessutil.com/) - Received e-CF XML invoices to DGII 606 TXT
+- [EFINFPR Builder for Puerto Rico informative returns](https://efinfpr.businessutil.com/) - Build the EFINFPR files for SURI: 480.6SP, 480.6A, 480.7A
+- [EFW2PR Builder for Puerto Rico W-2PR](https://efw2pr.businessutil.com/) - Build the EFW2PR file for SURI
+- [Gratificación Check](https://clgratificacion.businessutil.com/) - Check the legal gratificación (art. 50, 25% with a 4.75 minimum-wage cap) for a whole Chilean payroll from a CSV
+- [Marangatu Registro](https://marangatu.businessutil.com/) - Build Marangatu sales and purchases import files
+- [PPD Rep Check](https://ppdrep.businessutil.com/) - Check PPD invoices against payment complements
+- [Previred 105 TXT](https://previred.businessutil.com/) - Payroll spreadsheet to the Previred 105-field TXT
+
+## Payroll and tax in other countries
+
+- [AmnestyPlan KE 2026](https://kraamnesty.businessutil.com/) - Work out what to pay to keep the KRA 2026 tax amnesty, line by line
+- [CPFEZPay](https://cpfezpay.businessutil.com/) - Build the CPF EZPay (FTP) file from a payroll CSV
+- [ElevmiLog](https://elevmilog.businessutil.com/) - Turn your Elevmi care log PDF into a CSV before 20 December 2026
+- [IryohiForm](https://iryohi.businessutil.com/) - Receipts in, 医療費集計フォーム rows out
+- [Krita KRA Rescue](https://krarescue.businessutil.com/) - Get the merged image and layer list out of a Krita .kra file
+- [NGPAYE](https://ngpaye.businessutil.com/) - Nigeria PAYE 2026 for a whole payroll
+- [NZFIF](https://nzfif.businessutil.com/) - NZ FIF income from broker CSVs
+- [NZMPO Schedule Check](https://nzmpo.businessutil.com/) - Build and check your IRD Multi-payment Option schedule before you upload it
+- [NZPayday Check](https://nzpayday.businessutil.com/) - Build and check your NZ payday filing file before you upload it
+- [PH MicroAbatement 2026](https://phabatement.businessutil.com/) - Work out what the BIR micro taxpayer abatement leaves you to pay, case by case
+- [Qatar WPS SIF Builder](https://qatarwpssif.businessutil.com/) - Build the Qatar WPS salary file (SIF) from your payroll CSV
+- [RedundancyWait](https://redundancywait.businessutil.com/) - Estimate your Centrelink wait after a redundancy
+- [SettleClock](https://settleclock.businessutil.com/) - Work out when your ILR qualifying period completes and which English level applies
+- [SIFBuilder UAE](https://uaewpssif.businessutil.com/) - Turn a payroll sheet into a UAE WPS Salary Information File (SIF)
+
+## More tools
+
+- [ACH File Checker](https://achcheck.businessutil.com/) - Check a NACHA ACH file for errors and get a corrected copy with the totals recomputed
+- [AEP Footage Lister](https://aepfootage.businessutil.com/) - List every footage file and composition in an After Effects project, without opening After Effects
+- [Aged Customer Statements](https://agedstatements.businessutil.com/) - Turn an aged receivables export into one PDF statement per customer
+- [Akai Disk Image to WAV Converter](https://akaiimg.businessutil.com/) - Open an Akai S1000 or S3000 disk image and save its samples as WAV files
+- [AndroidId](https://androidid.businessutil.com/) - Turn your APK files into a roster of package names and signing-key fingerprints
+- [AVCHD Date Renamer](https://mtsdate.businessutil.com/) - Rename AVCHD .MTS camcorder clips to their real recording date
+- [BinHex Decoder](https://hqxdecode.businessutil.com/) - Decode an old Mac BinHex .hqx file into its data and resource forks
+- [CamBatch](https://cambatch.businessutil.com/) - Reconcile CAM / NNN for every tenant at once
+- [CBV to PGN](https://cbvpgn.businessutil.com/) - Convert ChessBase .cbv and .cbh databases to PGN
+- [CherryTree Notes Opener](https://ctbopen.businessutil.com/) - Open a CherryTree .ctb notebook as Markdown files in folders
+- [Chromium Cache Recovery](https://chromecache.businessutil.com/) - Get images, videos and files back out of a Discord, Chrome or Edge cache folder
+- [Days to Pay Report](https://daystopay.businessutil.com/) - Average days to pay per customer from your invoice export, weighted by amount
+- [DonorAck](https://donorack.businessutil.com/) - Year-end donor letters from a CSV
+- [DV Tape Dates](https://dvdate.businessutil.com/) - Name MiniDV tape captures by the day they were recorded
+- [FastFoto Pairs](https://fastfotopair.businessutil.com/) - Pair each Epson FastFoto print with its enhanced copy and back scan
+- [Field Recorder Sound Report](https://bwfsheet.businessutil.com/) - Sound report and timecode start for BWF files
+- [FL Studio Sample Lister](https://flpsamples.businessutil.com/) - List every sample path in your FL Studio projects and flag the ones that will break
+- [FLIR Radiometric JPG Reader](https://flirjpgdata.businessutil.com/) - Read the raw sensor counts out of a FLIR radiometric JPG
+- [Google Drive Cache Rescue](https://drivefscache.businessutil.com/) - Get your files back from the Google Drive for desktop cache, with their real names and folders
+- [GoPro Chapter Joiner](https://gprochapters.businessutil.com/) - Join GoPro chapter files into one MP4 per recording
+- [GPX Track Splitter](https://gpxsplit.businessutil.com/) - Split a long GPX track into parts a GPS device will load
+- [HosELog](https://hoselog.businessutil.com/) - Find HOS violations in your ELD file
+- [ICS Reminder Editor](https://icsalarms.businessutil.com/) - Add, replace or strip the reminders of every event in an .ics calendar
+- [ICS Time Zone Fix](https://icstzfix.businessutil.com/) - Fix the wrong hours in an .ics calendar by choosing its time zone
+- [IcsSplit](https://icssplit.businessutil.com/) - Split a large .ics calendar under the 1 MB import limit
+- [IFV to MP4 Converter](https://ifvmp4.businessutil.com/) - Convert CCTV .ifv recordings to MP4 in your browser
+- [Invoice PDF Splitter](https://invoicesplit.businessutil.com/) - Split one combined PDF into one PDF per invoice, named by number and customer
+- [Kdenlive Clip List](https://kdenliveclips.businessutil.com/) - List every media file a Kdenlive project uses, and which ones are missing
+- [LicenceLadder NI](https://niladder.businessutil.com/) - Work out which Northern Ireland new-driver rules apply and when R plates end
+- [LiveSplit Splits Cleaner](https://lssprune.businessutil.com/) - Remove short junk attempts from a LiveSplit .lss file and recalculate your golds
+- [Mac PICT Image to PNG Converter](https://pictopen.businessutil.com/) - Turn an old Mac PICT picture into a PNG in your browser
+- [MindManager MMAP Opener](https://mmapopen.businessutil.com/) - Open a MindManager .mmap map as a Markdown and OPML outline
+- [MOD Clip Date Namer](https://modmoidate.businessutil.com/) - Rename JVC Everio and Canon MOD clips to their recording date, in your browser
+- [MVR to MP4](https://mvrmp4.businessutil.com/) - Convert CCTV .mvr recordings to MP4
+- [NCCICheck](https://nccicheck.businessutil.com/) - Check claim lines against NCCI edits
+- [NewDriverClock](https://newdriverclock.businessutil.com/) - Work out the 2027 new-driver course and licence dates in Colorado, Virginia or Washington
+- [Notepad Tab Recovery](https://notepadtabs.businessutil.com/) - Recover the text of unsaved and saved Windows 11 Notepad tabs from TabState files
+- [NpiSlice](https://npislice.businessutil.com/) - Cut the full US NPI registry file down to the providers you need
+- [OBS Scene Check](https://obsscenecheck.businessutil.com/) - List every media file in an OBS scene collection, and which ones are missing
+- [Old Flash .fla Bitmap and Sound Extractor](https://flabinopen.businessutil.com/) - Pull the bitmaps, sounds and library names out of an old binary Flash .fla
+- [PagePlus File Opener](https://pppopen.businessutil.com/) - Open Serif PagePlus .ppp files and get your text and pictures
+- [Paint Shop Pro .psp Layer Extractor](https://pspopen.businessutil.com/) - Open a .psp or .pspimage file and save each layer and the flattened image as PNG
+- [QuickTime VR Panorama to JPG](https://qtvrpano.businessutil.com/) - Open QuickTime VR .mov and .qtvr panoramas in 360
+- [Rentcap](https://rentcap.businessutil.com/) - Check rent increases in a rent roll against the California, Oregon and Washington caps
+- [SER Video Frame Sorter](https://serframes.businessutil.com/) - Rank the frames of a planetary SER video by sharpness and save the best as 16-bit TIFF
+- [SimCity 2000 City to Map Image Converter](https://sc2cityimg.businessutil.com/) - Turn a SimCity 2000 .sc2 save into a full-city map image and a city facts card
+- [SportTracks Fitlog to TCX/GPX](https://fitlogout.businessutil.com/) - Open SportTracks Fitlog files as TCX and GPX
+- [StackOpen](https://stackopen.businessutil.com/) - Open a HyperCard stack as web pages
+- [SubConform](https://subconform.businessutil.com/) - Re-time your SRT or WebVTT subtitles through the EDL of a re-cut timeline
+- [Supplier Price Check](https://pricecreep.businessutil.com/) - Find supplier price increases in your invoice lines
+- [Video Date Fixer](https://vidmetadate.businessutil.com/) - Set the real creation date on your MP4 and MOV videos without re-encoding them
+- [WA Smart Lock Tenant Policy](https://wasmartlock.businessutil.com/) - Write the Washington smart-lock data policy tenants must receive
+- [WLMP to MP4](https://wlmpmp4.businessutil.com/) - Turn a Movie Maker .wlmp project into an MP4
+- [Wyze Clip Joiner](https://wyzeclips.businessutil.com/) - Join Wyze SD card clips into one MP4 per hour or day
+- [XD File Opener](https://xdopen.businessutil.com/) - Open Adobe XD .xd files without Adobe XD
+- [Xero GL Line Detail Join](https://xerogllines.businessutil.com/) - Join Xero GL lines to invoice items, quantities and unit prices
+- [Xero Invoice PDF Renamer](https://xinvrename.businessutil.com/) - Rename the invoice PDFs downloaded from Xero by number, contact and date
