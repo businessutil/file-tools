@@ -125,6 +125,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Text Message Book](https://textbook.businessutil.com/) - Turn text messages into a printable book with photos
 - [The Bat! .tbb to mbox Converter](https://tbbopen.businessutil.com/) - Open a The Bat! MESSAGES.TBB and save its mail as an mbox and a CSV
 - [ThreadPDF](https://threadpdf.businessutil.com/) - Save your iPhone or Mac text messages as one PDF per conversation
+- [Trakt to Letterboxd](https://traktboxd.businessutil.com/) - Move your Trakt movie history into Letterboxd import files
 - [TreeFix](https://treefix.businessutil.com/) - Repair garbled GEDCOM encoding and export clean UTF-8
 - [Trello Board to PDF](https://trellojson.businessutil.com/) - Turn a Trello board JSON export into a PDF and a CSV
 - [Unsubscribe Scan](https://unsubscan.businessutil.com/) - Find every newsletter sender in an MBOX file, with its unsubscribe link
@@ -429,6 +430,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [TfStateSheet](https://tfstatesheet.businessutil.com/) - Terraform state resources in one table
 - [TicketArchive](https://ticketarchive.businessutil.com/) - Read a Zendesk export with every comment
 - [TraceSplit](https://tracesplit.businessutil.com/) - Message trace CSV: one row per recipient, split by sender or status
+- [VCF to CSV](https://vcfcsv.businessutil.com/) - Turn your vCard contacts into a CSV with one row per contact
 
 ## Online shops and payouts
 
