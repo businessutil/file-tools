@@ -228,6 +228,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Avantage VGD to CSV](https://vgdcsv.businessutil.com/) - Convert Thermo Avantage .vgd XPS spectra to CSV and PNG plots
 - [Avionics Due Dates](https://avionicsdue.businessutil.com/) - Check altimeter, transponder and ELT due dates for a fleet from a CSV
 - [Baggage Claim Letter](https://bagclaim.businessutil.com/) - Get your baggage claim deadlines, the 1,519 SDR limit and a claim letter
+- [Bates Numbering](https://batesnumber.businessutil.com/) - Bates numbering for many PDFs at once, one sequence
 - [BioLogic MPR Export](https://mprout.businessutil.com/) - Open BioLogic EC-Lab .mpr files as CSV and PNG
 - [Blood Pressure Report](https://bpreport.businessutil.com/) - Home blood pressure readings turned into a printable report for your doctor
 - [Bulk PUB File Export](https://pubbulk.businessutil.com/) - Convert a folder of .pub files to PDF in one run
@@ -312,6 +313,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Money Claim Interest](https://ukclaimint.businessutil.com/) - Work out 8% interest on an unpaid debt and build a letter of claim
 - [MTD Client Checker](https://ukmtdlist.businessutil.com/) - Sort your clients by Making Tax Digital start date
 - [Multisim to PDF](https://ms14pdf.businessutil.com/) - Open a Multisim .ms14 file and save the circuit as PDF
+- [Numbers to Excel](https://numbersexcel.businessutil.com/) - Numbers to Excel: open a .numbers file on Windows as .xlsx
 - [NY Deposit Letter](https://nydeposit.businessutil.com/) - Make a New York security deposit demand letter with the 14-day deadline worked out
 - [NyUniform: NY Hospitality Uniform Maintenance Pay Owed](https://nyuniform.businessutil.com/) - Work out the uniform maintenance pay owed for each week in New York restaurants and hotels
 - [O2Ring Night Reader](https://o2ringvld.businessutil.com/) - Read your O2Ring overnight file as a CSV and SpO2 night chart
@@ -322,10 +324,12 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Oregon Child Care Ratio Checker](https://orchildratio.businessutil.com/) - Check every Oregon child care room and time slot against the mixed-age ratio table
 - [Osmo Action GPS](https://osmogpx.businessutil.com/) - Get the GPS track out of DJI Osmo Action videos as GPX and CSV
 - [PageNumeral](https://pagenumeral.businessutil.com/) - Add Roman numeral front-matter page numbers to a PDF, then restart the body at 1
+- [Pages to PDF](https://pagespdf.businessutil.com/) - Pages to PDF and Word: open a .pages file on Windows, no Mac needed
 - [Pallet Layer Planner](https://palletlayer.businessutil.com/) - Pallet load pattern planner: boxes per layer, layers, weight and cube
 - [Palm Memo Reader](https://palmpdb.businessutil.com/) - Read your old Palm MemoDB.pdb memos as a CSV and a text file
 - [Paradox Table Reader](https://paradoxdb.businessutil.com/) - Open a Paradox .DB table and save its records as CSV and HTML
 - [Part 135 Flight Time Checker](https://part135time.businessutil.com/) - Check Part 135 crew flight logs against 14 CFR 135.267 from a CSV
+- [PDF Mail Merge](https://pdfmailmerge.businessutil.com/) - PDF mail merge: fill one PDF form from every row of a spreadsheet
 - [PdfFormsCSV](https://pdfformscsv.businessutil.com/) - Combine filled PDF forms into one CSV, one row per form
 - [PDO to PDF](https://pdopdf.businessutil.com/) - Open Pepakura .pdo files and print them as PDF
 - [Periodic Inspection Due Dates](https://periodicinsp.businessutil.com/) - Check periodic inspection due dates from a fleet CSV
