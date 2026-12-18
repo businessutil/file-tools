@@ -1,6 +1,6 @@
-# Tools for files that will not open
+# Small browser tools for specific files and tasks
 
-A list of small, single-purpose browser tools. Each one opens, converts or repairs one specific kind of file or export: an old document format, a phone backup, a chat export, a bank or tax file.
+A list of small, single-purpose browser tools. Each one does one job: open, convert or repair one kind of file or export (an old document format, a phone backup, a chat export, a bank file), or work out one specific payroll or tax figure.
 
 Every tool runs in your browser and has its own page with a sample file, its limits and its price. Most are paid, with a free preview first.
 
