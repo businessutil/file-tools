@@ -808,6 +808,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [GoPro Chapter Joiner](https://gprochapters.businessutil.com/) - Join GoPro chapter files into one MP4 per recording
 - [GPX Track Splitter](https://gpxsplit.businessutil.com/) - Split a long GPX track into parts a GPS device will load
 - [HosELog](https://hoselog.businessutil.com/) - Find HOS violations in your ELD file
+- [I-94 to N-400 Trips](https://i94trips.businessutil.com/) - I-94 travel history to N-400 trips: every trip outside the US, with days counted
 - [ICS Reminder Editor](https://icsalarms.businessutil.com/) - Add, replace or strip the reminders of every event in an .ics calendar
 - [ICS Time Zone Fix](https://icstzfix.businessutil.com/) - Fix the wrong hours in an .ics calendar by choosing its time zone
 - [IcsSplit](https://icssplit.businessutil.com/) - Split a large .ics calendar under the 1 MB import limit
