@@ -842,3 +842,4 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [XD File Opener](https://xdopen.businessutil.com/) - Open Adobe XD .xd files without Adobe XD
 - [Xero GL Line Detail Join](https://xerogllines.businessutil.com/) - Join Xero GL lines to invoice items, quantities and unit prices
 - [Xero Invoice PDF Renamer](https://xinvrename.businessutil.com/) - Rename the invoice PDFs downloaded from Xero by number, contact and date
+- [ZIP Repair](https://zipfix.businessutil.com/) - ZIP repair: recover the files from a corrupted or cut ZIP
