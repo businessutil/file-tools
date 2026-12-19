@@ -88,6 +88,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Medium Book](https://mediumbook.businessutil.com/) - Turn your Medium export into one EPUB book, in your browser
 - [Mem Notes Export](https://memexport.businessutil.com/) - Export your Mem notes to Markdown before Mem closes on 15 January 2027
 - [Messenger Export Fixer](https://messengerfix.businessutil.com/) - Fix broken accents and emoji in your Messenger export
+- [Messenger to PDF](https://messengerpdf.businessutil.com/) - Facebook Messenger messages to PDF and a searchable archive
 - [MoodleFiles](https://moodlefiles.businessutil.com/) - Get every file out of a Moodle course backup under its original name
 - [Moon+ Reader Highlights](https://moonreaderhl.businessutil.com/) - Turn Moon+ Reader highlights into Markdown, CSV and a PDF, grouped by book
 - [Notebook PDF](https://notebookpdf.businessutil.com/) - Turn a notebook export into printable PDF pages
