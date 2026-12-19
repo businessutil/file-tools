@@ -815,6 +815,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Mac PICT Image to PNG Converter](https://pictopen.businessutil.com/) - Turn an old Mac PICT picture into a PNG in your browser
 - [MindManager MMAP Opener](https://mmapopen.businessutil.com/) - Open a MindManager .mmap map as a Markdown and OPML outline
 - [MOD Clip Date Namer](https://modmoidate.businessutil.com/) - Rename JVC Everio and Canon MOD clips to their recording date, in your browser
+- [MP4 Repair](https://mp4repair.businessutil.com/) - Repair a broken MP4 or MOV video (moov atom not found)
 - [MVR to MP4](https://mvrmp4.businessutil.com/) - Convert CCTV .mvr recordings to MP4
 - [NCCICheck](https://nccicheck.businessutil.com/) - Check claim lines against NCCI edits
 - [NewDriverClock](https://newdriverclock.businessutil.com/) - Work out the 2027 new-driver course and licence dates in Colorado, Virginia or Washington
