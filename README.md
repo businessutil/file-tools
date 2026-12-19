@@ -96,6 +96,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Old iPhone Backup Reader](https://mbdbopen.businessutil.com/) - Open an old iTunes iPhone backup and export its files with their real names
 - [Open BKF Files](https://bkfopen.businessutil.com/) - Open Windows XP .bkf backups on Windows 10 and 11 and get your files back
 - [Open OneNote Files](https://onepages.businessutil.com/) - Open OneNote .one section files and export every page as PDF or Markdown
+- [Open P6 .xer files](https://xerview.businessutil.com/) - Open Primavera P6 .xer files in Excel, PDF and MS Project
 - [PaprikaOut](https://paprikaout.businessutil.com/) - Turn your Paprika recipe export into a recipe book and Markdown
 - [Pegasus Mail .PMM Converter (folders to mbox and EML)](https://pegasuspmm.businessutil.com/) - Open Pegasus Mail .PMM folders and save the mail as mbox files, EML files and a CSV
 - [Photos Captions Export](https://photoscaps.businessutil.com/) - Export your Apple Photos captions, keywords and albums to CSV
