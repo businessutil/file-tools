@@ -111,6 +111,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Saved Places Export](https://savedplaces.businessutil.com/) - Turn your saved places into KML and GPX files
 - [Screen Time Export](https://screentimeout.businessutil.com/) - Export your Mac Screen Time app usage to CSV
 - [Sdocx to PDF](https://sdocxpdf.businessutil.com/) - Convert Samsung Notes .sdocx files to PDF and text
+- [Signal Backup Reader](https://signalopen.businessutil.com/) - Read a Signal Android backup in your browser and save each chat as PDF
 - [Slack Export to PDF](https://slackzip.businessutil.com/) - Turn your Slack export into one PDF per channel
 - [Sleep as Android Flattener](https://sleepandroid.businessutil.com/) - Flatten your Sleep as Android export into one CSV row per night
 - [SMS Backup PDF](https://smsbrpdf.businessutil.com/) - Turn an SMS Backup and Restore XML into one PDF per conversation
