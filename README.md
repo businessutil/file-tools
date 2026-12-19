@@ -54,6 +54,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [FitMerge](https://fitmerge.businessutil.com/) - Merge a Fit export into one daily CSV and a list of activities
 - [FlickrDate](https://flickrdate.businessutil.com/) - Put the dates and titles back into your Flickr photos
 - [GarminSets](https://garminsets.businessutil.com/) - Get every strength set from a Garmin .FIT workout as a CSV, with the weights
+- [GEDCOM Viewer](https://gedcomview.businessutil.com/) - View a GEDCOM family tree file as a PDF family book and tree charts
 - [Golf Scorecard CSV](https://golfscorecard.businessutil.com/) - Turn your Garmin Connect golf scorecards into one CSV row per hole
 - [Goodnotes to PDF](https://goodnotespdf.businessutil.com/) - Convert .goodnotes files to PDF without the Goodnotes app
 - [Google Chat Takeout to PDF](https://gchatpdf.businessutil.com/) - Turn your Google Chat Takeout into one PDF per conversation
@@ -829,6 +830,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [StackOpen](https://stackopen.businessutil.com/) - Open a HyperCard stack as web pages
 - [SubConform](https://subconform.businessutil.com/) - Re-time your SRT or WebVTT subtitles through the EDL of a re-cut timeline
 - [Supplier Price Check](https://pricecreep.businessutil.com/) - Find supplier price increases in your invoice lines
+- [TeslaCam Clip Merger](https://teslacammerge.businessutil.com/) - Merge Tesla dashcam clips into one video
 - [Video Date Fixer](https://vidmetadate.businessutil.com/) - Set the real creation date on your MP4 and MOV videos without re-encoding them
 - [WA Smart Lock Tenant Policy](https://wasmartlock.businessutil.com/) - Write the Washington smart-lock data policy tenants must receive
 - [WLMP to MP4](https://wlmpmp4.businessutil.com/) - Turn a Movie Maker .wlmp project into an MP4
