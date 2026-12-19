@@ -139,6 +139,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [VmgBridge](https://vmgbridge.businessutil.com/) - Turn old .vmg phone messages into an SMS Backup & Restore XML file and a CSV
 - [WangNotes](https://wangnotes.businessutil.com/) - Burn Wang annotations into a TIFF and save as PDF
 - [WellnessCSV](https://wellnesscsv.businessutil.com/) - Turn your Garmin export into a daily CSV of sleep, HRV, stress and steps
+- [WhatsApp Backup Decrypt](https://wacrypt.businessutil.com/) - Decrypt a WhatsApp Android backup with your own key
 - [WhatsApp Chat Export](https://wachatbackup.businessutil.com/) - Export WhatsApp chats from an iPhone backup to PDF and CSV
 - [WhatsApp to Excel](https://waexcel.businessutil.com/) - Turn a WhatsApp chat export into a clean Excel table
 - [WHOOP and Oura Merge](https://whoopoura.businessutil.com/) - Merge WHOOP and Oura exports into one daily CSV with sources
