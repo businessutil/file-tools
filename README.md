@@ -629,6 +629,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [MedicaidHoursLog](https://medicaidhourslog.businessutil.com/) - Log Medicaid community engagement hours and check the 80-hour month
 - [MedWindow](https://medwindow.businessutil.com/) - Find the best 12-month period for your Canadian medical expense credit, and the spouse who should claim it
 - [MissedRmd5329: missed RMD excise tax and Form 5329 Part IX lines](https://missedrmd.businessutil.com/) - Work out the 25% or 10% excise tax on a missed RMD, with the correction deadline and Form 5329 lines
+- [Netflix Viewing History](https://netflixhistory.businessutil.com/) - Netflix viewing history stats and a year recap, built in your browser
 - [NyEquityDays](https://nyequitydays.businessutil.com/) - NY workday fraction for RSUs and options
 - [Ontario Rent Increase Check](https://onrentcap.businessutil.com/) - Check an Ontario rent increase notice against the 90-day, 12-month and guideline rules
 - [Option basis for Form 8949](https://optionbasis.businessutil.com/) - Cost option assignments into Form 8949
