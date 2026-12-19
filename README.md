@@ -813,6 +813,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ICS Time Zone Fix](https://icstzfix.businessutil.com/) - Fix the wrong hours in an .ics calendar by choosing its time zone
 - [IcsSplit](https://icssplit.businessutil.com/) - Split a large .ics calendar under the 1 MB import limit
 - [IFV to MP4 Converter](https://ifvmp4.businessutil.com/) - Convert CCTV .ifv recordings to MP4 in your browser
+- [Image Repair](https://imgrepair.businessutil.com/) - Image repair: fix corrupted PNG and TIFF files that will not open
 - [Invoice PDF Splitter](https://invoicesplit.businessutil.com/) - Split one combined PDF into one PDF per invoice, named by number and customer
 - [Kdenlive Clip List](https://kdenliveclips.businessutil.com/) - List every media file a Kdenlive project uses, and which ones are missing
 - [LicenceLadder NI](https://niladder.businessutil.com/) - Work out which Northern Ireland new-driver rules apply and when R plates end
