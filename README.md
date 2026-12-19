@@ -154,6 +154,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 
 - [AiAudit](https://aiaudit.businessutil.com/) - Audit Illustrator and EPS files: fonts, inks, swatches and links as CSV
 - [AlsTempo](https://alstempo.businessutil.com/) - Get the tempo map and time signatures out of an Ableton Live set
+- [Audio File Repair](https://audiorepair.businessutil.com/) - Audio file repair: fix a corrupted WAV, MP3 or M4A recording that will not play
 - [Audiobook MP3 Joiner](https://audiobookjoin.businessutil.com/) - Join MP3 chapter files into one audiobook with chapters, without re-encoding
 - [Broken JPG Repair](https://jpgfix.businessutil.com/) - Repair JPG photos that will not open
 - [Burst Keep](https://burstkeep.businessutil.com/) - Keep one photo per burst from a phone folder and move the rest aside
