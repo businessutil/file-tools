@@ -37,6 +37,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [CallogBackup](https://callogbackup.businessutil.com/) - Export your iPhone call history from a backup to a CSV and a report
 - [CardFix](https://cardfix.businessutil.com/) - Repair garbled vCard names and rescue dropped photos
 - [Chat to Slack](https://chat2slack.businessutil.com/) - Turn Discord, Telegram and WhatsApp chats into a Slack import file
+- [Claude Chat Export to PDF](https://claudeexport.businessutil.com/) - Export your Claude chats to PDF, Markdown and one searchable archive
 - [Clue Data PDF](https://cluepdf.businessutil.com/) - Turn your Clue data export into a report for your doctor
 - [ColorNote Backup Reader](https://colornoteopen.businessutil.com/) - Open your ColorNote backup file and get every note and checklist as TXT, Markdown and CSV
 - [Daylio Backup Reader](https://daylioback.businessutil.com/) - Turn your Daylio backup into CSV and Markdown, with a year in moods
