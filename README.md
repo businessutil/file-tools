@@ -341,6 +341,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Paradox Table Reader](https://paradoxdb.businessutil.com/) - Open a Paradox .DB table and save its records as CSV and HTML
 - [Part 135 Flight Time Checker](https://part135time.businessutil.com/) - Check Part 135 crew flight logs against 14 CFR 135.267 from a CSV
 - [PDF Mail Merge](https://pdfmailmerge.businessutil.com/) - PDF mail merge: fill one PDF form from every row of a spreadsheet
+- [PDF Repair](https://pdfrepair.businessutil.com/) - PDF repair: fix a corrupted or damaged PDF that will not open
 - [PdfFormsCSV](https://pdfformscsv.businessutil.com/) - Combine filled PDF forms into one CSV, one row per form
 - [PDO to PDF](https://pdopdf.businessutil.com/) - Open Pepakura .pdo files and print them as PDF
 - [Periodic Inspection Due Dates](https://periodicinsp.businessutil.com/) - Check periodic inspection due dates from a fleet CSV
@@ -440,6 +441,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Outlook Mac Mail Opener](https://olmopen.businessutil.com/) - Open an Outlook for Mac .olm file and export its mail as .eml files
 - [Outlook MSG to PDF](https://msgpdf.businessutil.com/) - Convert Outlook .msg emails to PDF and extract their attachments, in your browser
 - [PenFindSheet](https://penfindsheet.businessutil.com/) - Burp and ZAP findings in one sheet
+- [PST Repair](https://pstrepair.businessutil.com/) - PST repair: recover emails from a corrupted Outlook PST file, without Outlook
 - [RuleSheet](https://rwzrules.businessutil.com/) - Outlook rules file to a readable table
 - [SbomSheet](https://sbomsheet.businessutil.com/) - SBOM components and licenses to Excel
 - [SiteStorage](https://sitestorage.businessutil.com/) - SharePoint site storage ranking from CSV
