@@ -272,6 +272,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [EU261 Claim Letter](https://eu261.businessutil.com/) - Work out your EU261 flight compensation and get a claim letter to the airline
 - [EUDR GeoJSON](https://eudrgeojson.businessutil.com/) - Turn plot coordinates into a checked EUDR GeoJSON file
 - [ExamView to Word](https://examviewdocx.businessutil.com/) - Convert ExamView .bnk and .tst files to Word with the answer key
+- [Excel File Repair](https://xlsxrepair.businessutil.com/) - Repair a corrupted .xlsx file and recover its data
 - [Federal Grant Budget MTDC and Indirect Cost](https://grantmtdc.businessutil.com/) - Get the MTDC base and the 15% indirect cost of a federal grant budget
 - [FileMaker .fp5 to CSV Converter](https://fmpoldcsv.businessutil.com/) - Open an old FileMaker Pro .fp3 or .fp5 database and save every record as CSV
 - [Flight Duty Period Checker](https://fdp117.businessutil.com/) - Check every pilot duty assignment against 14 CFR 117 Table B from a CSV
