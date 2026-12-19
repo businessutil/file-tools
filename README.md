@@ -348,6 +348,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Periodic Inspection Due Dates](https://periodicinsp.businessutil.com/) - Check periodic inspection due dates from a fleet CSV
 - [Pilot Recency Checker](https://pilotrecency.businessutil.com/) - Check pilot passenger and instrument currency per 14 CFR 61.57 from a logbook CSV
 - [Pipefit Offset Calculator](https://pipefit.businessutil.com/) - Offset, rolling offset and cut lengths in feet, inches and fractions
+- [PLT Viewer](https://pltview.businessutil.com/) - PLT viewer: open a .plt plot file and save it as PDF at true scale
 - [Polar .hrm Converter](https://polarhrm.businessutil.com/) - Turn an old Polar .hrm session file into a CSV and a TCX
 - [Positive Pay File](https://positivepay.businessutil.com/) - Turn a check register CSV into a bank Positive Pay issued-check file
 - [Postal Entry](https://postalentry.businessutil.com/) - Turn a month of postal shipments into the CBP postal entry spreadsheet, with row checks
