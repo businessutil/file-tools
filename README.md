@@ -241,6 +241,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [cClassTrib Check](https://cclasstrib.businessutil.com/) - Check the cClassTrib and CST-IBS/CBS codes in your product list against the official table
 - [CCTV DAV to MP4 Converter](https://davplay.businessutil.com/) - Convert a CCTV .dav clip to a standard MP4, with the camera time kept
 - [ChemStation to CSV](https://chemchcsv.businessutil.com/) - Convert Agilent ChemStation .ch files to CSV, with a plot
+- [CHM to PDF](https://chmpdf.businessutil.com/) - Open a .chm help file on a Mac: convert CHM to PDF
 - [Chrome Session Tab Recovery](https://chromesess.businessutil.com/) - Recover your lost Chrome, Edge or Brave tabs from the Session file as URLs, CSV and bookmarks
 - [Classic Mac Sound Extractor](https://sndresopen.businessutil.com/) - Turn the sounds in an old Mac resource fork into playable WAV files
 - [CleanRedact](https://cleanredact.businessutil.com/) - Strip hidden data that survives a PDF redaction
@@ -253,6 +254,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [CourtPDF25](https://courtpdf25.businessutil.com/) - Check your PDFs against the San Bernardino e-filing rules before you file
 - [Crane Certification Check](https://cranecert.businessutil.com/) - Check crane operator certifications from a CSV
 - [CrossrefCSV](https://crossrefcsv.businessutil.com/) - Turn a journal article spreadsheet into Crossref deposit XML
+- [CSV Splitter](https://csvsplit.businessutil.com/) - Split a large CSV file into parts Excel can open
 - [CSV2IIF](https://csv2iif.businessutil.com/) - Turn a bank CSV into QuickBooks IIF, QBO and QIF import files
 - [CsvDateFix](https://csvdatefix.businessutil.com/) - Fix mixed day and month dates
 - [Dashcam GPS Track](https://dashgpx.businessutil.com/) - Turn dashcam MP4 clips into one GPX track and CSV
@@ -423,6 +425,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Mattermost CSV](https://mattermostcsv.businessutil.com/) - Mattermost export to channel CSV
 - [Mbox Attachment Dates](https://mboxattachdates.businessutil.com/) - Take every attachment out of an mbox file, named by email date
 - [MBOX to PDF](https://mboxpdf.businessutil.com/) - Turn an MBOX mailbox into readable PDFs, in your browser
+- [MSG to EML](https://msgeml.businessutil.com/) - Convert Outlook .msg emails to standard .eml files, in your browser
 - [NameAudit](https://nameaudit.businessutil.com/) - Find names OneDrive will reject
 - [NessusXlsx](https://nessusxlsx.businessutil.com/) - Nessus scans to one Excel table
 - [NewmanCSV](https://newmancsv.businessutil.com/) - Newman run results to CSV
@@ -815,6 +818,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Old Flash .fla Bitmap and Sound Extractor](https://flabinopen.businessutil.com/) - Pull the bitmaps, sounds and library names out of an old binary Flash .fla
 - [PagePlus File Opener](https://pppopen.businessutil.com/) - Open Serif PagePlus .ppp files and get your text and pictures
 - [Paint Shop Pro .psp Layer Extractor](https://pspopen.businessutil.com/) - Open a .psp or .pspimage file and save each layer and the flattened image as PNG
+- [Plist Viewer](https://plistview.businessutil.com/) - Open a binary plist file and convert it to XML or JSON in your browser
 - [QuickTime VR Panorama to JPG](https://qtvrpano.businessutil.com/) - Open QuickTime VR .mov and .qtvr panoramas in 360
 - [Rentcap](https://rentcap.businessutil.com/) - Check rent increases in a rent roll against the California, Oregon and Washington caps
 - [SER Video Frame Sorter](https://serframes.businessutil.com/) - Rank the frames of a planetary SER video by sharpness and save the best as 16-bit TIFF
