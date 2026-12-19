@@ -269,6 +269,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [DocxTables](https://docxtables.businessutil.com/) - Pull every table from many Word .docx files into one Excel workbook
 - [DQF Clock](https://dqfclock.businessutil.com/) - Turn a fleet's driver list into a due-date table and a reminder calendar file
 - [DVD-VR VRO Splitter](https://vrosplit.businessutil.com/) - Split a DVD recorder VR\_MOVIE.VRO into one .mpg per recording, with its real date
+- [DWF to PDF](https://dwfpdf.businessutil.com/) - DWF to PDF: open Autodesk .dwf and .dwfx drawings and save them as PDF
 - [Energy Back Bill Check](https://ukbackbill.businessutil.com/) - Check which energy bill periods a 12-month back bill can charge
 - [EU261 Claim Letter](https://eu261.businessutil.com/) - Work out your EU261 flight compensation and get a claim letter to the airline
 - [EUDR GeoJSON](https://eudrgeojson.businessutil.com/) - Turn plot coordinates into a checked EUDR GeoJSON file
