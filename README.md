@@ -174,6 +174,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [iPhoto Library Reader](https://iphotolib.businessutil.com/) - Read an old iPhoto library's Library.apdb into a CSV of photos, events, albums and keywords
 - [iPod and iPhone .ithmb to PNG Converter](https://ithmbopen.businessutil.com/) - Open .ithmb photo cache files from an old iPod or iPhone and save the pictures as PNG
 - [IPV to PNG](https://ipvpng.businessutil.com/) - Convert ibisPaint .ipv files to PNG
+- [KML Converter](https://kmlconvert.businessutil.com/) - KML to Excel, CSV, DXF, GPX and PDF: convert Google Earth KML and KMZ files
 - [LayerLedger](https://psdaudit.businessutil.com/) - PSD and PSB to CSV: layer tree, text with fonts, linked files, one-page summary
 - [Layout Rescue](https://layoutrescue.businessutil.com/) - Recover classic QuarkXPress layouts as InDesign IDML
 - [LensYear](https://lensyear.businessutil.com/) - Count the lenses and focal lengths you really use in a year of photos
