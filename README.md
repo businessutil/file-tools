@@ -163,6 +163,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ClipPeel](https://clippeel.businessutil.com/) - Turn a Clip Studio Paint .clip file into a layered PSD and one PNG per layer
 - [ComicProof](https://comicproof.businessutil.com/) - Make a PDF proof from a Clip Studio project
 - [CutBridge](https://cutbridge.businessutil.com/) - Move a Final Cut Pro timeline into Premiere, cut by cut
+- [DXF to KML](https://dxfkml.businessutil.com/) - DXF to KML: put a CAD drawing on Google Earth
 - [Edit Transfer](https://edittransfer.businessutil.com/) - Convert Audacity AUP3 to an editable REAPER project
 - [EncoreOpen](https://encopen.businessutil.com/) - Open your Encore .enc scores as MusicXML and MIDI
 - [Exposure Bridge](https://exposurebridge.businessutil.com/) - Interpolate Lightroom XMP exposure across a long timelapse
