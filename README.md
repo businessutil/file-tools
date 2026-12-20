@@ -30,6 +30,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ApkgBridge](https://apkgbridge.businessutil.com/) - Get the cards, text and media files out of an Anki .apkg
 - [Apple Health CSV](https://applehealthcsv.businessutil.com/) - Turn an Apple Health export into one CSV per metric
 - [Apple Health PDF Report](https://healthpdf.businessutil.com/) - Turn an Apple Health export into a doctor-ready PDF for the dates you choose
+- [Apple Music History](https://applemusichist.businessutil.com/) - Apple Music listening history: all-time stats by year
 - [AttendanceMerge](https://attendancemerge.businessutil.com/) - Merge meeting attendance exports into one table of people and minutes
 - [Basecamp Export to CSV](https://basecampcsv.businessutil.com/) - Turn your Basecamp export into CSV files and one PDF per project
 - [BeReal Export Restorer](https://berealdate.businessutil.com/) - Restore the date and place of every BeReal photo from your export
@@ -483,11 +484,11 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [NessusXlsx](https://nessusxlsx.businessutil.com/) - Nessus scans to one Excel table
 - [NewmanCSV](https://newmancsv.businessutil.com/) - Newman run results to CSV
 - [OFT File Viewer](https://oftopen.businessutil.com/) - Open Outlook .oft email templates without Outlook, in your browser
+- [OLM to PST and EML](https://olmopen.businessutil.com/) - Convert an Outlook for Mac .olm file to PST and EML
 - [OpenAPI to Excel](https://openapixlsx.businessutil.com/) - OpenAPI and Swagger endpoints to Excel
 - [OST to PST Converter](https://ostpst.businessutil.com/) - Convert an Outlook OST to a PST in your browser
 - [Outlook Autocomplete List Reader](https://outlookauto.businessutil.com/) - Turn your Outlook autocomplete file into a CSV and vCard of remembered addresses
 - [Outlook File Reader](https://ostopen.businessutil.com/) - Open an Outlook .pst or .ost file without Outlook and export its messages
-- [Outlook Mac Mail Opener](https://olmopen.businessutil.com/) - Open an Outlook for Mac .olm file and export its mail as .eml files
 - [Outlook MSG to PDF](https://msgpdf.businessutil.com/) - Convert Outlook .msg emails to PDF and extract their attachments, in your browser
 - [PenFindSheet](https://penfindsheet.businessutil.com/) - Burp and ZAP findings in one sheet
 - [PST Repair](https://pstrepair.businessutil.com/) - PST repair: recover emails from a corrupted Outlook PST file, without Outlook
