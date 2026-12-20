@@ -323,6 +323,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [MADEPOSIT](https://madeposit.businessutil.com/) - Work out the Massachusetts security-deposit interest owed to each tenant, with the yearly statement
 - [Maryland Deposit Return Planner](https://mddeposit.businessutil.com/) - Plan Maryland security deposit caps, 45-day returns, interest and itemized lists for every move-out from a CSV
 - [Maryland Lien Deadline Planner](https://mdlien.businessutil.com/) - Plan Maryland subcontractor notice and lien petition deadlines for every job from a CSV
+- [MDF File Reader](https://mdfopen.businessutil.com/) - Open a SQL Server .mdf file without SQL Server, in your browser
 - [MHT to PDF](https://mhtpdf.businessutil.com/) - MHT to PDF: open a saved web page (.mht, .mhtml, .webarchive) as a PDF and HTML in your browser
 - [Minnesota Deposit Return Planner](https://mndeposit.businessutil.com/) - Plan Minnesota security deposit returns, interest and statements for every move-out from a CSV
 - [Miranda Chat History Exporter](https://mirandadat.businessutil.com/) - Open a Miranda IM profile .dat and save every chat as HTML, TXT and CSV
