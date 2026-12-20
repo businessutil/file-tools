@@ -172,10 +172,12 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Burst Keep](https://burstkeep.businessutil.com/) - Keep one photo per burst from a phone folder and move the rest aside
 - [CarArt](https://carart.businessutil.com/) - Shrink MP3 cover art so your car stereo shows it
 - [CBZ to PDF](https://cbzpdf.businessutil.com/) - CBZ to PDF: convert a .cbz comic to PDF in your browser
+- [CDR to PDF](https://cdrpdf.businessutil.com/) - CDR to PDF: open CorelDRAW .cdr files and save every page as PDF and SVG
 - [ClipPeel](https://clippeel.businessutil.com/) - Turn a Clip Studio Paint .clip file into a layered PSD and one PNG per layer
 - [ComicProof](https://comicproof.businessutil.com/) - Make a PDF proof from a Clip Studio project
 - [CutBridge](https://cutbridge.businessutil.com/) - Move a Final Cut Pro timeline into Premiere, cut by cut
 - [DSS to MP3](https://dssmp3.businessutil.com/) - DSS and DS2 to MP3: open Olympus and Philips dictation files
+- [DWF to PDF](https://dwfpdf.businessutil.com/) - DWF to PDF: open Autodesk .dwf and .dwfx drawings and save them as PDF
 - [DXF to KML](https://dxfkml.businessutil.com/) - DXF to KML: put a CAD drawing on Google Earth
 - [Edit Transfer](https://edittransfer.businessutil.com/) - Convert Audacity AUP3 to an editable REAPER project
 - [EncoreOpen](https://encopen.businessutil.com/) - Open your Encore .enc scores as MusicXML and MIDI
@@ -266,7 +268,6 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Cash Transaction Totals](https://ctragg.businessutil.com/) - Total cash per person per business day for CTR review from a CSV
 - [cClassTrib Check](https://cclasstrib.businessutil.com/) - Check the cClassTrib and CST-IBS/CBS codes in your product list against the official table
 - [CCTV DAV to MP4 Converter](https://davplay.businessutil.com/) - Convert a CCTV .dav clip to a standard MP4, with the camera time kept
-- [CDR to PDF](https://cdrpdf.businessutil.com/) - CDR to PDF: open CorelDRAW .cdr files and save every page as PDF and SVG
 - [ChemStation to CSV](https://chemchcsv.businessutil.com/) - Convert Agilent ChemStation .ch files to CSV, with a plot
 - [CHM to PDF](https://chmpdf.businessutil.com/) - Open a .chm help file on a Mac: convert CHM to PDF
 - [Chrome Session Tab Recovery](https://chromesess.businessutil.com/) - Recover your lost Chrome, Edge or Brave tabs from the Session file as URLs, CSV and bookmarks
@@ -292,7 +293,6 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [DocxTables](https://docxtables.businessutil.com/) - Pull every table from many Word .docx files into one Excel workbook
 - [DQF Clock](https://dqfclock.businessutil.com/) - Turn a fleet's driver list into a due-date table and a reminder calendar file
 - [DVD-VR VRO Splitter](https://vrosplit.businessutil.com/) - Split a DVD recorder VR\_MOVIE.VRO into one .mpg per recording, with its real date
-- [DWF to PDF](https://dwfpdf.businessutil.com/) - DWF to PDF: open Autodesk .dwf and .dwfx drawings and save them as PDF
 - [Energy Back Bill Check](https://ukbackbill.businessutil.com/) - Check which energy bill periods a 12-month back bill can charge
 - [EU261 Claim Letter](https://eu261.businessutil.com/) - Work out your EU261 flight compensation and get a claim letter to the airline
 - [EUDR GeoJSON](https://eudrgeojson.businessutil.com/) - Turn plot coordinates into a checked EUDR GeoJSON file
@@ -437,6 +437,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Washington CCRS Check](https://waccrs.businessutil.com/) - Washington CCRS CSV files, checked before upload
 - [Washington Lien Deadline Planner](https://walien.businessutil.com/) - Plan Washington claim of lien, notice and foreclosure deadlines for every job from a CSV
 - [Winamp Library Reader](https://ndeopen.businessutil.com/) - Read Winamp main.dat and save your tracks, play counts and ratings to CSV
+- [WMZ to PNG](https://wmzpng.businessutil.com/) - Convert WMZ and EMZ pictures to PNG, SVG and PDF
 - [Word File Repair](https://docxrepair.businessutil.com/) - Repair a corrupted Word .docx file that will not open and recover its text
 - [WordCompat](https://wordcompat.businessutil.com/) - Which Word files use an old compatibility mode
 - [WordForms](https://wordforms.businessutil.com/) - Export filled Word form fields from many .docx files to one table
@@ -556,6 +557,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [eCPRXML](https://caecprxml.businessutil.com/) - California certified payroll CSV to DIR eCPR XML
 - [EldMiles](https://eldmiles.businessutil.com/) - Turn an ELD file into miles per state and province per quarter
 - [ExemptFloor](https://exemptfloor.businessutil.com/) - Check which salaried staff in California and Washington fall below the 2027 exempt floor
+- [FDF File Opener](https://fdfopen.businessutil.com/) - Open FDF and XFDF form-data files and see every field
 - [FlRt6](https://flrt6.businessutil.com/) - Florida RT-6 payroll CSV to DOR import file
 - [FMLA Leave Tracker](https://fmlaleave.businessutil.com/) - Check FMLA eligibility and weeks of leave used for every employee from a CSV
 - [Form 941 Deposit Checker](https://f941dep.businessutil.com/) - Check Form 941 deposit due dates and late deposits from a payroll CSV
