@@ -259,6 +259,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [BioLogic MPR Export](https://mprout.businessutil.com/) - Open BioLogic EC-Lab .mpr files as CSV and PNG
 - [Blood Pressure Report](https://bpreport.businessutil.com/) - Home blood pressure readings turned into a printable report for your doctor
 - [BRD File Viewer](https://brdview.businessutil.com/) - BRD viewer: open a .brd circuit board file and save it as PDF at true scale
+- [BSOD Dump Viewer](https://bsodview.businessutil.com/) - Read a Windows blue screen .dmp file: crash code, drivers and likely culprit
 - [Bulk PUB File Export](https://pubbulk.businessutil.com/) - Convert a folder of .pub files to PDF in one run
 - [CA Deposit Letter](https://cadeposit.businessutil.com/) - Make a California security deposit demand letter with the 21-day deadline worked out
 - [CA Final Pay Letter](https://cafinalpay.businessutil.com/) - Make a California final paycheck demand letter with the waiting-time penalty worked out
