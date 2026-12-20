@@ -69,6 +69,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Huawei Health ZIP to GPX Converter](https://huaweihealthzip.businessutil.com/) - Turn your Huawei Health data export into GPX and TCX files, one per workout
 - [I-9 Retention and Reverification Schedule](https://i9purge.businessutil.com/) - Work out when each Form I-9 can be purged and which work authorizations need reverification, from your HR export
 - [iCloud Photo Dates](https://icloudphotodates.businessutil.com/) - Put the real capture dates back on an iCloud Photos export
+- [iMessage to Android](https://imsgandroid.businessutil.com/) - Move iPhone texts to Android from your backup
 - [iMessageOpen](https://imessopen.businessutil.com/) - Read your iMessages from chat.db or sms.db, one PDF per conversation
 - [IncrediMail Mail Export](https://incredimailout.businessutil.com/) - Open old IncrediMail email without IncrediMail, and save each message as .eml
 - [InfoPathOut](https://infopathout.businessutil.com/) - Export filled InfoPath forms to Excel, CSV and PDF
@@ -120,6 +121,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Screen Time Export](https://screentimeout.businessutil.com/) - Export your Mac Screen Time app usage to CSV
 - [Sdocx to PDF](https://sdocxpdf.businessutil.com/) - Convert Samsung Notes .sdocx files to PDF and text
 - [Signal Backup Reader](https://signalopen.businessutil.com/) - Read a Signal Android backup in your browser and save each chat as PDF
+- [Skype Chat Export Reader](https://skypechat.businessutil.com/) - Turn a Skype export into one CSV table of every message
 - [Slack Export to PDF](https://slackzip.businessutil.com/) - Turn your Slack export into one PDF per channel
 - [Sleep as Android Flattener](https://sleepandroid.businessutil.com/) - Flatten your Sleep as Android export into one CSV row per night
 - [SMS Backup PDF](https://smsbrpdf.businessutil.com/) - Turn an SMS Backup and Restore XML into one PDF per conversation
@@ -340,6 +342,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Maryland Lien Deadline Planner](https://mdlien.businessutil.com/) - Plan Maryland subcontractor notice and lien petition deadlines for every job from a CSV
 - [MDF File Reader](https://mdfopen.businessutil.com/) - Open a SQL Server .mdf file without SQL Server, in your browser
 - [MHT to PDF](https://mhtpdf.businessutil.com/) - MHT to PDF: open a saved web page (.mht, .mhtml, .webarchive) as a PDF and HTML in your browser
+- [Minnesota Consolidated Sales Return Import Builder](https://mnsalesimport.businessutil.com/) - Build the Minnesota consolidated sales tax import file
 - [Minnesota Deposit Return Planner](https://mndeposit.businessutil.com/) - Plan Minnesota security deposit returns, interest and statements for every move-out from a CSV
 - [Miranda Chat History Exporter](https://mirandadat.businessutil.com/) - Open a Miranda IM profile .dat and save every chat as HTML, TXT and CSV
 - [Missouri Deposit Return Planner](https://modeposit.businessutil.com/) - Plan Missouri security deposit returns and the 30-day deadline for every move-out from a CSV
@@ -422,11 +425,14 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Unfair Dismissal Date Check](https://uksixmonth.businessutil.com/) - Check 6-month unfair dismissal service from 1 January 2027
 - [UPS Additional Handling Check](https://upsahcheck.businessutil.com/) - Flag which UPS packages pay Additional Handling or Large Package, with billable weight, from your package list
 - [US Flight Refund Letter](https://usflightrefund.businessutil.com/) - Work out your US airline refund under 14 CFR Part 260 and get a refund letter
+- [USPS January 2027 Rate Check](https://usps2027.businessutil.com/) - Compare your USPS shipping cost today with the January 2027 Retail rates, label by label
 - [Virginia Deposit Return Planner](https://vadeposit.businessutil.com/) - Plan Virginia security deposit returns and the 45-day deadline for every move-out from a CSV
 - [Virginia Lien Deadline Planner](https://valien.businessutil.com/) - Plan Virginia mechanic's lien deadlines for every job from a CSV
+- [Virginia VA-5 Upload File](https://vava5file.businessutil.com/) - Build the Virginia VA-5 withholding web-upload file from a CSV, with row and file-name checks
 - [Visio File Viewer](https://vsdxview.businessutil.com/) - Open Visio .vsdx files online and draw every page
 - [WA Deposit Letter](https://wadeposit.businessutil.com/) - Make a Washington security deposit demand letter with the 30-day deadline worked out
 - [WA Flood Disclosure](https://waflooddisc.businessutil.com/) - WA Flood Disclosure Packet
+- [Washington CCRS Check](https://waccrs.businessutil.com/) - Washington CCRS CSV files, checked before upload
 - [Washington Lien Deadline Planner](https://walien.businessutil.com/) - Plan Washington claim of lien, notice and foreclosure deadlines for every job from a CSV
 - [Winamp Library Reader](https://ndeopen.businessutil.com/) - Read Winamp main.dat and save your tracks, play counts and ratings to CSV
 - [WordCompat](https://wordcompat.businessutil.com/) - Which Word files use an old compatibility mode
@@ -496,6 +502,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Kindle Hours Recap](https://kindlehours.businessutil.com/) - Turn your Amazon Kindle data into a year of reading hours
 - [PayoutMatch](https://payoutmatch.businessutil.com/) - Match each bank deposit to its Airbnb payout and the reservations inside it
 - [RefundProof](https://refundproof.businessutil.com/) - Check refund claim photos for editing traces, cloned areas and missing metadata
+- [ShopeBay](https://shopebay.businessutil.com/) - Turn a Shopify product export into an eBay listing upload file
 - [ShopFeed](https://shopfeed.businessutil.com/) - Turn a Shopify product export into Google Merchant and Meta catalog feeds
 - [Shopify Net Sales by SKU](https://shopnetsku.businessutil.com/) - Turn a Shopify orders export into net sales per SKU
 - [ShopifyJournal](https://shopifyjournal.businessutil.com/) - Turn each Shopify payout into one balanced journal entry for QuickBooks
@@ -521,6 +528,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [SEPA Ireland](https://sepaireland.businessutil.com/) - Turn your member list into a SEPA Direct Debit file for your Irish bank
 - [StatementCSV](https://statementcsv.businessutil.com/) - Convert MT940 and camt.053 bank statements to a clean CSV
 - [UK Student Visa Funds Check](https://ukvisafunds.businessutil.com/) - Test your bank statement against the Student visa 28-day rule
+- [Xero to Metro Bank](https://xerobankfix.businessutil.com/) - Turn a Xero batch payment into a Metro Bank bulk payment file
 
 ## US payroll and state wage files
 
@@ -555,9 +563,11 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Hawaii W-2 File](https://hiw2.businessutil.com/) - Build the Hawaii EFW2 file for your W-2s from a payroll CSV, with row checks
 - [HolidayAccrual](https://holidayaccrual.businessutil.com/) - Check 12.07% holiday accrual and rolled-up pay for irregular-hours staff from a payroll CSV
 - [Hospital880](https://hospital880.businessutil.com/) - Check 8-and-80 overtime owed to hospital and nursing staff from a timeclock CSV
+- [IDES Wage Upload Builder](https://ilides.businessutil.com/) - Build Illinois IDES wage upload files
 - [Illinois EPRC Employee Import Checker](https://ileprccheck.businessutil.com/) - Build the IDOL EPRC employee import file
 - [InWage](https://inwage.businessutil.com/) - Build Indiana's wage file in the 2027 layout
 - [Kentucky W-2 File](https://kyw2.businessutil.com/) - Build and check the Kentucky W-2 EFW2 file
+- [Keystone EIT Upload Builder](https://keystoneeit.businessutil.com/) - Build the Keystone EIT quarterly upload CSV from a payroll CSV
 - [Long-Term Part-Time Check](https://ltptcheck.businessutil.com/) - Which part-time employees must get 401(k) deferral rights?
 - [Lytro to JPG](https://lytropano.businessutil.com/) - Open Lytro .lfp light field pictures as JPG
 - [Maine W-2 File](https://mew2.businessutil.com/) - Build and check the Maine W-2 EFW2 file
@@ -584,6 +594,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Ohio W-2 File](https://ohw2.businessutil.com/) - Build the Ohio W-2 upload file for OH\|TAX
 - [Oklahoma Wage File](https://okwage.businessutil.com/) - Oklahoma OESC quarterly wage file, built and checked
 - [Oregon iWire W-2 and 1099 Spreadsheet Builder](https://oriwire.businessutil.com/) - Build the Oregon iWire spreadsheet for W-2 and 1099-NEC
+- [Oregon Payroll 2027 Check](https://orpayroll2027.businessutil.com/) - Check Oregon UI tax and Paid Leave amounts for each 2027 pay run
 - [PA myPATH W-2 and REV-1667 Builder](https://parev1667.businessutil.com/) - Build the PA W-2 and REV-1667 files
 - [Registro Jornada Check](https://esjornada.businessutil.com/) - Check a Spanish timeclock file against the working-time limits
 - [RegularRate](https://regularrate.businessutil.com/) - Recalculate overtime when a bonus raises the regular rate
@@ -592,11 +603,13 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [South Carolina W-2 File](https://scw2.businessutil.com/) - Build the South Carolina W-2 file for MyDORWAY
 - [SplitShift](https://splitshift.businessutil.com/) - Check California split-shift premiums and reporting-time pay from a timeclock CSV
 - [SS Lump Sum Election](https://sslumpsum.businessutil.com/) - Compare Social Security back pay taxed the regular way or with the lump-sum election
+- [Timesheet Rounding Calculator](https://timeroundcalc.businessutil.com/) - Round time clock punches and see each employee's net hours
 - [Virginia W-2 File](https://vaw2.businessutil.com/) - Build and check the Virginia W-2 text file
 - [W2Box12](https://w2box12.businessutil.com/) - Assign W-2 box 12 codes from payroll
 - [WA Paid Leave 2027 Check](https://wapfml2027.businessutil.com/) - Check Washington Paid Family and Medical Leave premiums for 2027 pay dates
 - [WAPFLCHECK](https://wapflcheck.businessutil.com/) - Washington Paid Leave v8 upload file, checked
 - [WAWAGEIMPORT](https://wawageimport.businessutil.com/) - Washington EAMS wage import file, checked
+- [West Virginia Wage File](https://wvwage.businessutil.com/) - West Virginia UI wage file from payroll CSV
 - [WH-347](https://wh347.businessutil.com/) - Certified payroll WH-347 from a timesheet CSV
 - [Wisconsin W-2 File](https://wiw2.businessutil.com/) - Build and check the Wisconsin W-2 EFW2 file
 - [Wisconsin Wage File](https://wiwage.businessutil.com/) - Wisconsin DWD quarterly wage and contribution files, built and checked
@@ -669,6 +682,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [KoboHours](https://kobohours.businessutil.com/) - Turn your Kobo reading data into a year recap and a highlights export
 - [Live Photo to Motion](https://tomotion.businessutil.com/) - Convert iPhone Live Photos to Android Motion Photos in batches
 - [Loop Habit Year Recap](https://loophabits.businessutil.com/) - Turn your Loop Habit Tracker backup into a year recap
+- [Mail Year Recap](https://mboxrecap.businessutil.com/) - Turn one MBOX mail file into a yearly recap of your mail
 - [MedicaidHoursLog](https://medicaidhourslog.businessutil.com/) - Log Medicaid community engagement hours and check the 80-hour month
 - [MedWindow](https://medwindow.businessutil.com/) - Find the best 12-month period for your Canadian medical expense credit, and the spouse who should claim it
 - [MissedRmd5329: missed RMD excise tax and Form 5329 Part IX lines](https://missedrmd.businessutil.com/) - Work out the 25% or 10% excise tax on a missed RMD, with the correction deadline and Form 5329 lines
@@ -692,6 +706,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [SaversCredit](https://saverscredit.businessutil.com/) - Figure your 2026 Form 8880 saver's credit
 - [SearchYear](https://searchyear.businessutil.com/) - Turn your Google search history into a year recap and a CSV
 - [Ski Day GPX Runs](https://skigpx.businessutil.com/) - Split a ski or snowboard GPX track into runs and lifts
+- [South Carolina Consolidated Sales Tax Return Workbook Builder](https://scconsol.businessutil.com/) - Build the South Carolina consolidated sales tax return workbook
 - [SsdiWorkClock 2027](https://ssdiworkclock.businessutil.com/) - Count your SSDI trial work months and see when the 36-month extended period runs
 - [Staking Ledger](https://stakingledger.businessutil.com/) - Staking income ledger with basis lots
 - [Strava Year Recap](https://stravayear.businessutil.com/) - Turn your Strava export into a one-page year recap
@@ -699,6 +714,9 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [TipsLedger](https://tipsledger.businessutil.com/) - Log your tips and see the deduction left after the cap and the phase-out
 - [TranscriptDecode](https://transcriptdecode.businessutil.com/) - Decode each line of an IRS account transcript in your browser
 - [TruckPerDiem](https://truckperdiem.businessutil.com/) - Count per diem days and the 80% limit for truck drivers from a trips CSV
+- [TxWineSched3](https://txdsched3.businessutil.com/) - Build your TABC Schedule 3 wine shipment CSV
+- [Uber Rides Recap](https://ridesrecap.businessutil.com/) - Make a recap of your Uber rides for the year
+- [Untappd Year Recap](https://untappdyear.businessutil.com/) - Turn your Untappd Beer History into a year recap, a CSV and a recap card
 - [Wash Sale Scanner](https://washsale.businessutil.com/) - Find wash sales across brokers
 - [Watch Year Recap](https://watchyear.businessutil.com/) - Turn your Apple Health export into a year recap: story images and a poster
 - [Xero Prepayment & Accrual Schedule Journals](https://xeroprepay.businessutil.com/) - Split Xero prepayments and deferred income into monthly journals, with a Manual Journal CSV and a balance check at month end
@@ -746,6 +764,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Modelo 347 CSV to TXT](https://modelo347.businessutil.com/) - Turn your customers and suppliers CSV into the Modelo 347 file
 - [Modelo 349 CSV to TXT](https://modelo349.businessutil.com/) - Turn your intra-EU operations CSV into the Modelo 349 file
 - [Modelo 720 checklist](https://modelo720.businessutil.com/) - Foreign accounts and securities for Modelo 720
+- [Modelo F-50 Navarra CSV to TXT](https://navarraf50.businessutil.com/) - Turn your Navarra customers and suppliers CSV into the Modelo F-50 file
 - [NMWCheck](https://nmwcheck.businessutil.com/) - Check National Minimum Wage pay per hour for each pay period from a payroll CSV
 - [NZ Holiday Pay](https://nzholidaypay.businessutil.com/) - Work out NZ public holiday pay and alternative holidays for 2027 under the Holidays Act 2003
 - [OSSReturn](https://ossreturn.businessutil.com/) - Build your EU OSS quarterly VAT return
@@ -819,6 +838,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [NZFIF](https://nzfif.businessutil.com/) - NZ FIF income from broker CSVs
 - [NZMPO Schedule Check](https://nzmpo.businessutil.com/) - Build and check your IRD Multi-payment Option schedule before you upload it
 - [NZPayday Check](https://nzpayday.businessutil.com/) - Build and check your NZ payday filing file before you upload it
+- [OmanWPS](https://omanwps.businessutil.com/) - Turn a payroll sheet into an Oman WPS salary file for BankDhofar
 - [PH MicroAbatement 2026](https://phabatement.businessutil.com/) - Work out what the BIR micro taxpayer abatement leaves you to pay, case by case
 - [Qatar WPS SIF Builder](https://qatarwpssif.businessutil.com/) - Build the Qatar WPS salary file (SIF) from your payroll CSV
 - [RedundancyWait](https://redundancywait.businessutil.com/) - Estimate your Centrelink wait after a redundancy
