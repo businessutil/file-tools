@@ -385,6 +385,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [SMART Notebook to PDF](https://smartnbpdf.businessutil.com/) - Convert SMART Notebook .notebook files to PDF, one page per slide
 - [Stair Cut Sheet](https://stairfrac.businessutil.com/) - Stair stringer calculator in feet, inches and fractions, with a printable cut sheet
 - [StuffIt .sit Unpacker](https://sitopen.businessutil.com/) - Open a classic Mac StuffIt .sit archive and get its folders, files and an index as a ZIP
+- [Tachograph DDD Viewer](https://tachoddd.businessutil.com/) - Read digital tachograph .ddd files in your browser, with infringements
 - [Tagged Outline](https://taggedoutline.businessutil.com/) - Create PDF bookmarks from tagged headings
 - [Tasks Move for Todoist](https://tasksmove.businessutil.com/) - Google Tasks and VTODO .ics files to a Todoist import CSV
 - [Teen Work Hours Checker](https://teenhours.businessutil.com/) - Check 14 and 15 year old shifts against the federal work-hour and time limits
