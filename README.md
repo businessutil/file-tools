@@ -399,6 +399,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Title IV Return Calculator](https://r2t4.businessutil.com/) - Calculate the Title IV return of aid for every withdrawn student from a CSV
 - [TomTom .ttbin Converter](https://ttbinrun.businessutil.com/) - Turn a TomTom .ttbin watch file into a GPX, a TCX and a CSV
 - [TX Deposit Letter](https://txdeposit.businessutil.com/) - Make a Texas security deposit demand letter with the 30-day deadline worked out
+- [UB-04 Form Printer](https://ub04print.businessutil.com/) - Print UB-04 facility claims aligned on the red form, from a CSV
 - [UK Redundancy Pay Batch](https://ukredundancy.businessutil.com/) - Work out statutory redundancy pay for a whole staff list
 - [Unfair Dismissal Date Check](https://uksixmonth.businessutil.com/) - Check 6-month unfair dismissal service from 1 January 2027
 - [UPS Additional Handling Check](https://upsahcheck.businessutil.com/) - Flag which UPS packages pay Additional Handling or Large Package, with billable weight, from your package list
