@@ -473,6 +473,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [LicenseTrim](https://licensetrim.businessutil.com/) - Find unused Microsoft 365 licenses
 - [MailboxQuota](https://mailboxquota.businessutil.com/) - Find mailboxes near their quota
 - [Mattermost CSV](https://mattermostcsv.businessutil.com/) - Mattermost export to channel CSV
+- [MBOX and EML to PST](https://mbxpst.businessutil.com/) - Convert MBOX and EML mail to an Outlook PST in your browser
 - [Mbox Attachment Dates](https://mboxattachdates.businessutil.com/) - Take every attachment out of an mbox file, named by email date
 - [MBOX to PDF](https://mboxpdf.businessutil.com/) - Turn an MBOX mailbox into readable PDFs, in your browser
 - [MSG to EML](https://msgeml.businessutil.com/) - Convert Outlook .msg emails to standard .eml files, in your browser
