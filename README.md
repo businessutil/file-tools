@@ -98,6 +98,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Messenger to PDF](https://messengerpdf.businessutil.com/) - Facebook Messenger messages to PDF and a searchable archive
 - [MoodleFiles](https://moodlefiles.businessutil.com/) - Get every file out of a Moodle course backup under its original name
 - [Moon+ Reader Highlights](https://moonreaderhl.businessutil.com/) - Turn Moon+ Reader highlights into Markdown, CSV and a PDF, grouped by book
+- [Notability to PDF](https://notabilitypdf.businessutil.com/) - Open Notability .note files on a PC and save them as PDF
 - [Notebook PDF](https://notebookpdf.businessutil.com/) - Turn a notebook export into printable PDF pages
 - [NoteStoreText](https://notestoretext.businessutil.com/) - Export your Apple Notes from NoteStore.sqlite as text and HTML files
 - [Old iPhone Backup Reader](https://mbdbopen.businessutil.com/) - Open an old iTunes iPhone backup and export its files with their real names
@@ -725,7 +726,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [TranscriptDecode](https://transcriptdecode.businessutil.com/) - Decode each line of an IRS account transcript in your browser
 - [TruckPerDiem](https://truckperdiem.businessutil.com/) - Count per diem days and the 80% limit for truck drivers from a trips CSV
 - [TxWineSched3](https://txdsched3.businessutil.com/) - Build your TABC Schedule 3 wine shipment CSV
-- [Uber Rides Recap](https://ridesrecap.businessutil.com/) - Make a recap of your Uber rides for the year
+- [Uber and Lyft Rides Recap](https://ridesrecap.businessutil.com/) - Make a recap of your Uber and Lyft rides for the year
 - [Untappd Year Recap](https://untappdyear.businessutil.com/) - Turn your Untappd Beer History into a year recap, a CSV and a recap card
 - [Wash Sale Scanner](https://washsale.businessutil.com/) - Find wash sales across brokers
 - [Watch Year Recap](https://watchyear.businessutil.com/) - Turn your Apple Health export into a year recap: story images and a poster
