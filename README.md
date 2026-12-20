@@ -411,6 +411,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [US Flight Refund Letter](https://usflightrefund.businessutil.com/) - Work out your US airline refund under 14 CFR Part 260 and get a refund letter
 - [Virginia Deposit Return Planner](https://vadeposit.businessutil.com/) - Plan Virginia security deposit returns and the 45-day deadline for every move-out from a CSV
 - [Virginia Lien Deadline Planner](https://valien.businessutil.com/) - Plan Virginia mechanic's lien deadlines for every job from a CSV
+- [Visio File Viewer](https://vsdxview.businessutil.com/) - Open Visio .vsdx files online and draw every page
 - [WA Deposit Letter](https://wadeposit.businessutil.com/) - Make a Washington security deposit demand letter with the 30-day deadline worked out
 - [WA Flood Disclosure](https://waflooddisc.businessutil.com/) - WA Flood Disclosure Packet
 - [Washington Lien Deadline Planner](https://walien.businessutil.com/) - Plan Washington claim of lien, notice and foreclosure deadlines for every job from a CSV
