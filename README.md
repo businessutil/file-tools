@@ -87,6 +87,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [LabelKeep](https://labelkeep.businessutil.com/) - Split a Gmail Takeout mbox into per-label folders of .eml files
 - [LINE Chat PDF](https://linepdf.businessutil.com/) - Turn a LINE chat export into a readable PDF and Excel
 - [LivePair](https://livepair.businessutil.com/) - Pair your Live Photo stills with their MOV clips after an iCloud export
+- [Logic to Audio](https://logicaudio.businessutil.com/) - Open a Logic Pro project on Windows: export its audio files as WAV and MP3
 - [Mac Contacts to vCard](https://abcdreader.businessutil.com/) - Turn your Mac Contacts database into a vCard and CSV
 - [Mbox Contacts](https://mboxcontacts.businessutil.com/) - List every contact in an MBOX file, with a CSV and vCard, in your browser
 - [Mbox Split by Year](https://mboxsplityear.businessutil.com/) - Split a big MBOX file into one .mbox per year or per sender, in your browser
