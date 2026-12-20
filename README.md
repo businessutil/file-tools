@@ -761,6 +761,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ROEXml](https://roexml.businessutil.com/) - Payroll CSV to ROE Web bulk upload XML
 - [T4A box 048 XML](https://t4abox048.businessutil.com/) - T4A box 048 payments CSV to CRA XML
 - [T4A-NR XML](https://t4anrxml.businessutil.com/) - T4A-NR payments CSV to CRA XML
+- [T5 XML Generator](https://t5xml.businessutil.com/) - T5 slips CSV to CRA T5 XML file
 - [T5013 XML](https://t5013xml.businessutil.com/) - Partner allocation CSV to CRA T5013 XML
 - [TFSAExcess](https://tfsaexcess.businessutil.com/) - Monthly TFSA excess and 1% tax for Form RC243
 
