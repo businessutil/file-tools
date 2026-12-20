@@ -231,6 +231,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ACA Large Employer Count](https://alecount.businessutil.com/) - Find out if your employer is an ACA Applicable Large Employer for next year
 - [AccdbOut](https://accdbout.businessutil.com/) - Export an Access database to CSV files
 - [Access Attachments](https://accessattachments.businessutil.com/) - Export Microsoft Access attachments by record
+- [ADA Dental Claim Printer](https://adaclaimprint.businessutil.com/) - Print ADA dental claims on the claim form, from a CSV
 - [Air Contaminant TWA](https://airpel.businessutil.com/) - Compute air contaminant 8-hour TWA and mixture index from a CSV
 - [APPR Claim Letter](https://apprclaim.businessutil.com/) - Work out your Canadian flight compensation and get the claim letter for the airline
 - [Arc Spaces Export](https://arcspaces.businessutil.com/) - Keep Arc Spaces and folders as bookmarks
@@ -240,6 +241,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Avantage VGD to CSV](https://vgdcsv.businessutil.com/) - Convert Thermo Avantage .vgd XPS spectra to CSV and PNG plots
 - [Avionics Due Dates](https://avionicsdue.businessutil.com/) - Check altimeter, transponder and ELT due dates for a fleet from a CSV
 - [Baggage Claim Letter](https://bagclaim.businessutil.com/) - Get your baggage claim deadlines, the 1,519 SDR limit and a claim letter
+- [BAI2 File Viewer](https://bai2view.businessutil.com/) - Open a bank BAI2 file as readable Excel or CSV
 - [Bates Numbering](https://batesnumber.businessutil.com/) - Bates numbering for many PDFs at once, one sequence
 - [BioLogic MPR Export](https://mprout.businessutil.com/) - Open BioLogic EC-Lab .mpr files as CSV and PNG
 - [Blood Pressure Report](https://bpreport.businessutil.com/) - Home blood pressure readings turned into a printable report for your doctor
@@ -331,6 +333,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Missouri Deposit Return Planner](https://modeposit.businessutil.com/) - Plan Missouri security deposit returns and the 30-day deadline for every move-out from a CSV
 - [Missouri Lien Statement Planner](https://molien.businessutil.com/) - Plan the Missouri mechanics' lien statement deadline for every job from a CSV
 - [Money Claim Interest](https://ukclaimint.businessutil.com/) - Work out 8% interest on an unpaid debt and build a letter of claim
+- [MPP File Reader](https://mppview.businessutil.com/) - Open Microsoft Project .mpp files with a Gantt chart, in Excel and PDF
 - [MTD Client Checker](https://ukmtdlist.businessutil.com/) - Sort your clients by Making Tax Digital start date
 - [Multisim to PDF](https://ms14pdf.businessutil.com/) - Open a Multisim .ms14 file and save the circuit as PDF
 - [NACHA File Generator](https://nachagen.businessutil.com/) - Turn a payee CSV into a NACHA ACH file for bank upload, with checks
@@ -759,6 +762,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [GSTHSTQuick](https://gsthstquick.businessutil.com/) - Build your GST/HST Quick Method return
 - [NR4 XML](https://nr4xml.businessutil.com/) - NR4 payments CSV to CRA XML
 - [ROEXml](https://roexml.businessutil.com/) - Payroll CSV to ROE Web bulk upload XML
+- [T3 XML Generator](https://t3xml.businessutil.com/) - T3 slips CSV to CRA T3 XML file
 - [T4 XML Generator](https://t4xml.businessutil.com/) - T4 slips and summary to CRA XML from a payroll CSV
 - [T4A box 048 XML](https://t4abox048.businessutil.com/) - T4A box 048 payments CSV to CRA XML
 - [T4A-NR XML](https://t4anrxml.businessutil.com/) - T4A-NR payments CSV to CRA XML
