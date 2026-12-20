@@ -333,6 +333,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Money Claim Interest](https://ukclaimint.businessutil.com/) - Work out 8% interest on an unpaid debt and build a letter of claim
 - [MTD Client Checker](https://ukmtdlist.businessutil.com/) - Sort your clients by Making Tax Digital start date
 - [Multisim to PDF](https://ms14pdf.businessutil.com/) - Open a Multisim .ms14 file and save the circuit as PDF
+- [NACHA File Generator](https://nachagen.businessutil.com/) - Turn a payee CSV into a NACHA ACH file for bank upload, with checks
 - [Notebook to PDF](https://ipynbpdf.businessutil.com/) - Notebook to PDF: turn a Jupyter .ipynb into a PDF and HTML in your browser
 - [Numbers to Excel](https://numbersexcel.businessutil.com/) - Numbers to Excel: open a .numbers file on Windows as .xlsx
 - [NY Deposit Letter](https://nydeposit.businessutil.com/) - Make a New York security deposit demand letter with the 14-day deadline worked out
