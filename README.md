@@ -759,6 +759,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [GSTHSTQuick](https://gsthstquick.businessutil.com/) - Build your GST/HST Quick Method return
 - [NR4 XML](https://nr4xml.businessutil.com/) - NR4 payments CSV to CRA XML
 - [ROEXml](https://roexml.businessutil.com/) - Payroll CSV to ROE Web bulk upload XML
+- [T4 XML Generator](https://t4xml.businessutil.com/) - T4 slips and summary to CRA XML from a payroll CSV
 - [T4A box 048 XML](https://t4abox048.businessutil.com/) - T4A box 048 payments CSV to CRA XML
 - [T4A-NR XML](https://t4anrxml.businessutil.com/) - T4A-NR payments CSV to CRA XML
 - [T5 XML Generator](https://t5xml.businessutil.com/) - T5 slips CSV to CRA T5 XML file
