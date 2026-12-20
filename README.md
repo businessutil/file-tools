@@ -433,6 +433,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [UPS Additional Handling Check](https://upsahcheck.businessutil.com/) - Flag which UPS packages pay Additional Handling or Large Package, with billable weight, from your package list
 - [US Flight Refund Letter](https://usflightrefund.businessutil.com/) - Work out your US airline refund under 14 CFR Part 260 and get a refund letter
 - [USPS January 2027 Rate Check](https://usps2027.businessutil.com/) - Compare your USPS shipping cost today with the January 2027 Retail rates, label by label
+- [Venmo Cash App Year](https://p2pyear.businessutil.com/) - Venmo and Cash App statements to Excel: one clean spreadsheet for the whole year
 - [Virginia Deposit Return Planner](https://vadeposit.businessutil.com/) - Plan Virginia security deposit returns and the 45-day deadline for every move-out from a CSV
 - [Virginia Lien Deadline Planner](https://valien.businessutil.com/) - Plan Virginia mechanic's lien deadlines for every job from a CSV
 - [Virginia VA-5 Upload File](https://vava5file.businessutil.com/) - Build the Virginia VA-5 withholding web-upload file from a CSV, with row and file-name checks
