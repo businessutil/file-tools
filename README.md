@@ -850,6 +850,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [RedundancyWait](https://redundancywait.businessutil.com/) - Estimate your Centrelink wait after a redundancy
 - [SettleClock](https://settleclock.businessutil.com/) - Work out when your ILR qualifying period completes and which English level applies
 - [SIFBuilder UAE](https://uaewpssif.businessutil.com/) - Turn a payroll sheet into a UAE WPS Salary Information File (SIF)
+- [Works WPS to Word](https://wpsworks.businessutil.com/) - Open old Microsoft Works .wps files in Word
 
 ## More tools
 
