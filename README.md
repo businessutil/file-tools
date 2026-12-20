@@ -921,6 +921,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [StackOpen](https://stackopen.businessutil.com/) - Open a HyperCard stack as web pages
 - [SubConform](https://subconform.businessutil.com/) - Re-time your SRT or WebVTT subtitles through the EDL of a re-cut timeline
 - [Supplier Price Check](https://pricecreep.businessutil.com/) - Find supplier price increases in your invoice lines
+- [SWF to MP4](https://swfmp4.businessutil.com/) - SWF to MP4: turn an old Flash .swf animation or game into a video, in your browser
 - [TeslaCam Clip Merger](https://teslacammerge.businessutil.com/) - Merge Tesla dashcam clips into one video
 - [Video Date Fixer](https://vidmetadate.businessutil.com/) - Set the real creation date on your MP4 and MOV videos without re-encoding them
 - [WA Smart Lock Tenant Policy](https://wasmartlock.businessutil.com/) - Write the Washington smart-lock data policy tenants must receive
