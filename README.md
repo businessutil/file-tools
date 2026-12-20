@@ -46,6 +46,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [DayOnePrint](https://dayoneprint.businessutil.com/) - Turn a Day One JSON export into a printable journal with photos inline
 - [EML Threads to PDF](https://emlthreads.businessutil.com/) - Group .eml emails into threads and export each thread as one PDF, in your browser
 - [EmlxOut](https://emlxout.businessutil.com/) - Export Apple Mail .emlx messages to .eml, mbox and an index in your browser
+- [Excel to vCard](https://xlsvcf.businessutil.com/) - Turn an Excel or CSV contact list into vCard files your phone can import
 - [Facebook Posts Export](https://fbposts.businessutil.com/) - Turn your Facebook posts into a WordPress import file, in your browser
 - [FbDates](https://fbdates.businessutil.com/) - Put the dates back into the photos from your Facebook download
 - [Final Cut Unused Media](https://fcpxmlunused.businessutil.com/) - Find the unused media in a Final Cut Pro library before you archive it
@@ -255,6 +256,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Bates Numbering](https://batesnumber.businessutil.com/) - Bates numbering for many PDFs at once, one sequence
 - [BioLogic MPR Export](https://mprout.businessutil.com/) - Open BioLogic EC-Lab .mpr files as CSV and PNG
 - [Blood Pressure Report](https://bpreport.businessutil.com/) - Home blood pressure readings turned into a printable report for your doctor
+- [BRD File Viewer](https://brdview.businessutil.com/) - BRD viewer: open a .brd circuit board file and save it as PDF at true scale
 - [Bulk PUB File Export](https://pubbulk.businessutil.com/) - Convert a folder of .pub files to PDF in one run
 - [CA Deposit Letter](https://cadeposit.businessutil.com/) - Make a California security deposit demand letter with the 21-day deadline worked out
 - [CA Final Pay Letter](https://cafinalpay.businessutil.com/) - Make a California final paycheck demand letter with the waiting-time penalty worked out
@@ -435,6 +437,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Washington CCRS Check](https://waccrs.businessutil.com/) - Washington CCRS CSV files, checked before upload
 - [Washington Lien Deadline Planner](https://walien.businessutil.com/) - Plan Washington claim of lien, notice and foreclosure deadlines for every job from a CSV
 - [Winamp Library Reader](https://ndeopen.businessutil.com/) - Read Winamp main.dat and save your tracks, play counts and ratings to CSV
+- [Word File Repair](https://docxrepair.businessutil.com/) - Repair a corrupted Word .docx file that will not open and recover its text
 - [WordCompat](https://wordcompat.businessutil.com/) - Which Word files use an old compatibility mode
 - [WordForms](https://wordforms.businessutil.com/) - Export filled Word form fields from many .docx files to one table
 - [WordGrid Batch](https://wordgridbatch.businessutil.com/) - Turn many word lists into printable word searches and answer keys
@@ -895,6 +898,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [PagePlus File Opener](https://pppopen.businessutil.com/) - Open Serif PagePlus .ppp files and get your text and pictures
 - [Paint Shop Pro .psp Layer Extractor](https://pspopen.businessutil.com/) - Open a .psp or .pspimage file and save each layer and the flattened image as PNG
 - [Plist Viewer](https://plistview.businessutil.com/) - Open a binary plist file and convert it to XML or JSON in your browser
+- [PowerPoint File Repair](https://pptxrepair.businessutil.com/) - Repair a corrupted PowerPoint .pptx file that will not open and recover its slides
 - [QuickTime VR Panorama to JPG](https://qtvrpano.businessutil.com/) - Open QuickTime VR .mov and .qtvr panoramas in 360
 - [Rentcap](https://rentcap.businessutil.com/) - Check rent increases in a rent roll against the California, Oregon and Washington caps
 - [SER Video Frame Sorter](https://serframes.businessutil.com/) - Rank the frames of a planetary SER video by sharpness and save the best as 16-bit TIFF
