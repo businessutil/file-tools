@@ -320,7 +320,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Hazardous Waste Clock](https://hwaccum.businessutil.com/) - Count hazardous waste accumulation days from a CSV
 - [HIPAA Breach Notice Log](https://hipaabreachlog.businessutil.com/) - Plan HIPAA breach notice deadlines and the HHS log from a CSV of incidents
 - [HLP to PDF](https://hlppdf.businessutil.com/) - Open old .hlp manuals on Windows 10 and 11: convert HLP to PDF
-- [HWP to Word](https://hwpword.businessutil.com/) - Convert Hangul .hwp and .hwpx files to an editable Word .docx
+- [HWP to PDF and Word](https://hwpword.businessutil.com/) - Convert Hangul .hwp and .hwpx files to PDF and an editable Word .docx
 - [ICQ Chat History Reader](https://icqdat.businessutil.com/) - Open old ICQ history .dat and .idx files and save every chat as HTML, TXT and CSV
 - [ICS to Excel](https://icsexcel.businessutil.com/) - Convert calendar .ics files to Excel rows
 - [IFTA CSV](https://iftacsv.businessutil.com/) - Turn a quarter of IFTA trip and fuel rows into the Virginia IFTA upload CSV
@@ -484,6 +484,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [NewmanCSV](https://newmancsv.businessutil.com/) - Newman run results to CSV
 - [OFT File Viewer](https://oftopen.businessutil.com/) - Open Outlook .oft email templates without Outlook, in your browser
 - [OpenAPI to Excel](https://openapixlsx.businessutil.com/) - OpenAPI and Swagger endpoints to Excel
+- [OST to PST Converter](https://ostpst.businessutil.com/) - Convert an Outlook OST to a PST in your browser
 - [Outlook Autocomplete List Reader](https://outlookauto.businessutil.com/) - Turn your Outlook autocomplete file into a CSV and vCard of remembered addresses
 - [Outlook File Reader](https://ostopen.businessutil.com/) - Open an Outlook .pst or .ost file without Outlook and export its messages
 - [Outlook Mac Mail Opener](https://olmopen.businessutil.com/) - Open an Outlook for Mac .olm file and export its mail as .eml files
