@@ -231,6 +231,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ACA Large Employer Count](https://alecount.businessutil.com/) - Find out if your employer is an ACA Applicable Large Employer for next year
 - [AccdbOut](https://accdbout.businessutil.com/) - Export an Access database to CSV files
 - [Access Attachments](https://accessattachments.businessutil.com/) - Export Microsoft Access attachments by record
+- [ACH Return File Reader](https://achreturns.businessutil.com/) - Read your bank's ACH return file: reason and fix for each payment
 - [ADA Dental Claim Printer](https://adaclaimprint.businessutil.com/) - Print ADA dental claims on the claim form, from a CSV
 - [Air Contaminant TWA](https://airpel.businessutil.com/) - Compute air contaminant 8-hour TWA and mixture index from a CSV
 - [APPR Claim Letter](https://apprclaim.businessutil.com/) - Work out your Canadian flight compensation and get the claim letter for the airline
