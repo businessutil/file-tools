@@ -67,6 +67,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [I-9 Retention and Reverification Schedule](https://i9purge.businessutil.com/) - Work out when each Form I-9 can be purged and which work authorizations need reverification, from your HR export
 - [iCloud Photo Dates](https://icloudphotodates.businessutil.com/) - Put the real capture dates back on an iCloud Photos export
 - [iMessageOpen](https://imessopen.businessutil.com/) - Read your iMessages from chat.db or sms.db, one PDF per conversation
+- [IncrediMail Mail Export](https://incredimailout.businessutil.com/) - Open old IncrediMail email without IncrediMail, and save each message as .eml
 - [InfoPathOut](https://infopathout.businessutil.com/) - Export filled InfoPath forms to Excel, CSV and PDF
 - [InstaDates](https://instadates.businessutil.com/) - Put your Instagram photo export back on the right day
 - [Instagram Chat Book](https://igchatbook.businessutil.com/) - Turn Instagram or Messenger messages into a printable book
