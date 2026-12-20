@@ -53,6 +53,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Fitbit to TCX](https://fitbittcx.businessutil.com/) - Turn your Fitbit workouts into TCX files for Garmin and Strava
 - [FitMerge](https://fitmerge.businessutil.com/) - Merge a Fit export into one daily CSV and a list of activities
 - [FlickrDate](https://flickrdate.businessutil.com/) - Put the dates and titles back into your Flickr photos
+- [Garmin Monitor FIT to CSV](https://garminmonitor.businessutil.com/) - Turn Garmin all-day monitoring .FIT files into a CSV of readings and daily totals
 - [GarminSets](https://garminsets.businessutil.com/) - Get every strength set from a Garmin .FIT workout as a CSV, with the weights
 - [GEDCOM Viewer](https://gedcomview.businessutil.com/) - View a GEDCOM family tree file as a PDF family book and tree charts
 - [Golf Scorecard CSV](https://golfscorecard.businessutil.com/) - Turn your Garmin Connect golf scorecards into one CSV row per hole
@@ -96,6 +97,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [NoteStoreText](https://notestoretext.businessutil.com/) - Export your Apple Notes from NoteStore.sqlite as text and HTML files
 - [Old iPhone Backup Reader](https://mbdbopen.businessutil.com/) - Open an old iTunes iPhone backup and export its files with their real names
 - [Open BKF Files](https://bkfopen.businessutil.com/) - Open Windows XP .bkf backups on Windows 10 and 11 and get your files back
+- [Open Nokia NBU Files](https://nbuopen.businessutil.com/) - Open Nokia .nbu backups: SMS, contacts, calendar and photos without PC Suite
 - [Open OneNote Files](https://onepages.businessutil.com/) - Open OneNote .one section files and export every page as PDF or Markdown
 - [Open P6 .xer files](https://xerview.businessutil.com/) - Open Primavera P6 .xer files in Excel, PDF and MS Project
 - [PaprikaOut](https://paprikaout.businessutil.com/) - Turn your Paprika recipe export into a recipe book and Markdown
@@ -188,6 +190,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [LrcatCSV](https://lrcatcsv.businessutil.com/) - Export a Lightroom Classic catalog to a CSV list of photos
 - [MatteStack](https://mattestack.businessutil.com/) - Convert EXR Cryptomatte masks to a 16-bit PSD
 - [MCFX to PDF](https://mcfxpdf.businessutil.com/) - Convert a CEWE photo book (.mcfx) to PDF
+- [MDP to PSD](https://mdppsd.businessutil.com/) - Convert MediBang and FireAlpaca .mdp files to layered PSD
 - [Merchant Image Check](https://merchimg500.businessutil.com/) - Check product images against Google's 500 x 500 px minimum before January 2027
 - [Motion Photo Splitter](https://motionsplit.businessutil.com/) - Split Motion Photos into a JPG and an MP4
 - [NWC to PDF](https://nwcpdf.businessutil.com/) - Open NoteWorthy .nwc files as PDF, MIDI and MusicXML
@@ -254,6 +257,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Cash Transaction Totals](https://ctragg.businessutil.com/) - Total cash per person per business day for CTR review from a CSV
 - [cClassTrib Check](https://cclasstrib.businessutil.com/) - Check the cClassTrib and CST-IBS/CBS codes in your product list against the official table
 - [CCTV DAV to MP4 Converter](https://davplay.businessutil.com/) - Convert a CCTV .dav clip to a standard MP4, with the camera time kept
+- [CDR to PDF](https://cdrpdf.businessutil.com/) - CDR to PDF: open CorelDRAW .cdr files and save every page as PDF and SVG
 - [ChemStation to CSV](https://chemchcsv.businessutil.com/) - Convert Agilent ChemStation .ch files to CSV, with a plot
 - [CHM to PDF](https://chmpdf.businessutil.com/) - Open a .chm help file on a Mac: convert CHM to PDF
 - [Chrome Session Tab Recovery](https://chromesess.businessutil.com/) - Recover your lost Chrome, Edge or Brave tabs from the Session file as URLs, CSV and bookmarks
@@ -305,6 +309,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Hazardous Waste Clock](https://hwaccum.businessutil.com/) - Count hazardous waste accumulation days from a CSV
 - [HIPAA Breach Notice Log](https://hipaabreachlog.businessutil.com/) - Plan HIPAA breach notice deadlines and the HHS log from a CSV of incidents
 - [HLP to PDF](https://hlppdf.businessutil.com/) - Open old .hlp manuals on Windows 10 and 11: convert HLP to PDF
+- [HWP to Word](https://hwpword.businessutil.com/) - Convert Hangul .hwp and .hwpx files to an editable Word .docx
 - [ICQ Chat History Reader](https://icqdat.businessutil.com/) - Open old ICQ history .dat and .idx files and save every chat as HTML, TXT and CSV
 - [ICS to Excel](https://icsexcel.businessutil.com/) - Convert calendar .ics files to Excel rows
 - [IFTA CSV](https://iftacsv.businessutil.com/) - Turn a quarter of IFTA trip and fuel rows into the Virginia IFTA upload CSV
@@ -377,6 +382,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Radiation Dose Totals](https://raddose.businessutil.com/) - Yearly radiation dose totals per worker against 10 CFR 20.1201, from a CSV
 - [Restricted Pesticide Record Checker](https://rupvalid.businessutil.com/) - Check restricted-use pesticide records against 7 CFR 110.3 from a CSV
 - [Right to Work Follow-up and Records Schedule](https://rtwlog.businessutil.com/) - Work out each right-to-work follow-up date and when the copies can be destroyed, from your staff CSV
+- [Rigol WFM to CSV](https://rigolcsv.businessutil.com/) - Convert Rigol oscilloscope .wfm files to CSV and PNG plots
 - [RRP Lead-Safe Job Records](https://rrprecords.businessutil.com/) - Check each EPA lead-safe renovation job record for missing items and keep dates
 - [RTFD Word](https://rtfdword.businessutil.com/) - Convert RTFD to Word with images
 - [SBA Size Standard Test](https://sbasize.businessutil.com/) - SBA size test: average employees with affiliates from a CSV
@@ -651,6 +657,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [iTunes Year Recap](https://itunesyear.businessutil.com/) - iTunes Wrapped: turn your Library.xml into a 2026 music recap
 - [KiddieTax](https://kiddietax.businessutil.com/) - Compare kiddie tax: Form 8615 or 8814
 - [KoboHours](https://kobohours.businessutil.com/) - Turn your Kobo reading data into a year recap and a highlights export
+- [Live Photo to Motion](https://tomotion.businessutil.com/) - Convert iPhone Live Photos to Android Motion Photos in batches
 - [Loop Habit Year Recap](https://loophabits.businessutil.com/) - Turn your Loop Habit Tracker backup into a year recap
 - [MedicaidHoursLog](https://medicaidhourslog.businessutil.com/) - Log Medicaid community engagement hours and check the 80-hour month
 - [MedWindow](https://medwindow.businessutil.com/) - Find the best 12-month period for your Canadian medical expense credit, and the spouse who should claim it
@@ -840,6 +847,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Invoice PDF Splitter](https://invoicesplit.businessutil.com/) - Split one combined PDF into one PDF per invoice, named by number and customer
 - [iPod Music Copier](https://ipodmusicout.businessutil.com/) - Copy an old iPod's music with the real song names
 - [Kdenlive Clip List](https://kdenliveclips.businessutil.com/) - List every media file a Kdenlive project uses, and which ones are missing
+- [KFN to MP4](https://kfnmp4.businessutil.com/) - Convert KaraFun .kfn songs to karaoke MP4
 - [LicenceLadder NI](https://niladder.businessutil.com/) - Work out which Northern Ireland new-driver rules apply and when R plates end
 - [LiveSplit Splits Cleaner](https://lssprune.businessutil.com/) - Remove short junk attempts from a LiveSplit .lss file and recalculate your golds
 - [Mac PICT Image to PNG Converter](https://pictopen.businessutil.com/) - Turn an old Mac PICT picture into a PNG in your browser
