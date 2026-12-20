@@ -30,7 +30,9 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [ApkgBridge](https://apkgbridge.businessutil.com/) - Get the cards, text and media files out of an Anki .apkg
 - [Apple Health CSV](https://applehealthcsv.businessutil.com/) - Turn an Apple Health export into one CSV per metric
 - [Apple Health PDF Report](https://healthpdf.businessutil.com/) - Turn an Apple Health export into a doctor-ready PDF for the dates you choose
+- [AttendanceMerge](https://attendancemerge.businessutil.com/) - Merge meeting attendance exports into one table of people and minutes
 - [Basecamp Export to CSV](https://basecampcsv.businessutil.com/) - Turn your Basecamp export into CSV files and one PDF per project
+- [BeReal Export Restorer](https://berealdate.businessutil.com/) - Restore the date and place of every BeReal photo from your export
 - [BlueskyCar](https://blueskycar.businessutil.com/) - Turn your Bluesky export (.car) into CSV and a readable page
 - [BookFix](https://bookfix.businessutil.com/) - Fix garbled quotes and accents in an EPUB
 - [BooksOut](https://booksout.businessutil.com/) - Get your Apple Books highlights out as Markdown files and a CSV
@@ -157,10 +159,12 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 
 ## Photos, video, audio and creative files
 
+- [ActionSheet](https://atntext.businessutil.com/) - Photoshop .atn to text and CSV: every action, step and value
 - [AiAudit](https://aiaudit.businessutil.com/) - Audit Illustrator and EPS files: fonts, inks, swatches and links as CSV
 - [AlsTempo](https://alstempo.businessutil.com/) - Get the tempo map and time signatures out of an Ableton Live set
 - [Audio File Repair](https://audiorepair.businessutil.com/) - Audio file repair: fix a corrupted WAV, MP3 or M4A recording that will not play
 - [Audiobook MP3 Joiner](https://audiobookjoin.businessutil.com/) - Join MP3 chapter files into one audiobook with chapters, without re-encoding
+- [BIN File Opener](https://binopen.businessutil.com/) - Open a .bin disc image: list its files, make an ISO, save the audio as WAV
 - [Broken JPG Repair](https://jpgfix.businessutil.com/) - Repair JPG photos that will not open
 - [Burst Keep](https://burstkeep.businessutil.com/) - Keep one photo per burst from a phone folder and move the rest aside
 - [CarArt](https://carart.businessutil.com/) - Shrink MP3 cover art so your car stereo shows it
@@ -254,6 +258,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [CA Final Pay Letter](https://cafinalpay.businessutil.com/) - Make a California final paycheck demand letter with the waiting-time penalty worked out
 - [Canada PR Residency Planner](https://pr730.businessutil.com/) - Count your 730 days in Canada for the five years before your application, from your trip list
 - [Canvas to Markdown](https://canvasmd.businessutil.com/) - Turn an Obsidian canvas into an outline, a PDF and a picture
+- [CARF XML](https://carfxml.businessutil.com/) - Turn a crypto transaction CSV into CARF / DAC8 XML
 - [Cash Transaction Totals](https://ctragg.businessutil.com/) - Total cash per person per business day for CTR review from a CSV
 - [cClassTrib Check](https://cclasstrib.businessutil.com/) - Check the cClassTrib and CST-IBS/CBS codes in your product list against the official table
 - [CCTV DAV to MP4 Converter](https://davplay.businessutil.com/) - Convert a CCTV .dav clip to a standard MP4, with the camera time kept
@@ -320,6 +325,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [IRMAA27](https://irmaa27.businessutil.com/) - Estimate what an SSA-44 request saves on your 2027 Medicare surcharge, by tier, month and year
 - [iTunes Library Reader](https://itlopen.businessutil.com/) - Read your iTunes Library.itl and save tracks and playlists to CSV
 - [IWB to PDF](https://iwbpdf.businessutil.com/) - Convert .iwb whiteboard files to PDF, one page per slide
+- [Keynote to PowerPoint](https://keynotepptx.businessutil.com/) - Open a Keynote .key file on Windows: editable PowerPoint and PDF, no Mac needed
 - [Kik Chat to PDF](https://kikopen.businessutil.com/) - Read your Kik chats from kik.sqlite, one PDF per chat
 - [Kindle Clippings Sorter](https://kindleclip.businessutil.com/) - Sort your Kindle highlights by book, in your browser
 - [Kodi Watched Export](https://kodiwatched.businessutil.com/) - Turn your Kodi MyVideos database into a watched list in CSV
@@ -374,6 +380,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Positive Pay File](https://positivepay.businessutil.com/) - Turn a check register CSV into a bank Positive Pay issued-check file
 - [Postal Entry](https://postalentry.businessutil.com/) - Turn a month of postal shipments into the CBP postal entry spreadsheet, with row checks
 - [Power Tab to PDF](https://ptbpdf.businessutil.com/) - Convert Power Tab .ptb files to printable PDF tabs
+- [PRN to PDF](https://prnpdf.businessutil.com/) - Turn a .prn print file into a PDF: PCL, Epson ESC/P and receipts
 - [Procreate to PNG](https://procreatepng.businessutil.com/) - Open Procreate .procreate files as PNG
 - [PS2 Save Opener](https://ps2saveopen.businessutil.com/) - Open a PS2 .psu save file and get its files, each under its own name
 - [QGD to CSV](https://qgdcsv.businessutil.com/) - Convert Shimadzu GC-MS .qgd files to CSV, with the chromatogram plot
@@ -521,6 +528,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [Arkansas W-2 File](https://arw2.businessutil.com/) - Build and check the Arkansas W-2 EFW2 file
 - [Arkansas Wage File](https://ar209b.businessutil.com/) - Arkansas AR209B.TXT wage file, built from payroll
 - [AWPayrollXML](https://awpayrollxml.businessutil.com/) - Payroll CSV to AASHTOWare Payroll XML
+- [BAC Costa Rica payroll TXT](https://bacplanillacr.businessutil.com/) - Payroll spreadsheet to the BAC Costa Rica payroll TXT
 - [BC and Alberta Holiday Pay](https://caholidaypay.businessutil.com/) - Work out BC and Alberta holiday pay from a daily wage log
 - [BIK Payrolling 2027](https://ukbikpayroll.businessutil.com/) - Check which benefits must be payrolled from April 2027 and the amount per payroll
 - [CA DE 9C Wage CSV Builder](https://cade9c.businessutil.com/) - Build the CA DE 9C wage CSV
@@ -652,6 +660,8 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [HomeOffice8829](https://homeoffice8829.businessutil.com/) - Form 8829 line by line, with carryovers
 - [HSALastMonth](https://hsalastmonth.businessutil.com/) - HSA last-month rule and Form 8889 limit
 - [HTS Code Checker](https://htscheck.businessutil.com/) - Check invoice HTS codes against the USITC tariff schedule before you declare
+- [HVAC Duct Sizer](https://ductsizer.businessutil.com/) - Size HVAC ducts by friction rate or velocity, with rectangular equivalents, in imperial and metric
+- [Illinois ST-1 Sales Tax File](https://ilst1.businessutil.com/) - Build the Illinois ST-1 sales and use tax return file from your sales CSV, with every line checked
 - [InheritLots](https://inheritlots.businessutil.com/) - Form 8949 for inherited shares
 - [IsoAMT](https://isoamt.businessutil.com/) - Estimate your ISO AMT adjustment
 - [iTunes Year Recap](https://itunesyear.businessutil.com/) - iTunes Wrapped: turn your Library.xml into a 2026 music recap
@@ -783,6 +793,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 
 - [Aguinaldo Payroll Check](https://mxaguinaldo.businessutil.com/) - Check aguinaldo, vacation days and prima vacacional for a whole Mexican payroll from a CSV
 - [BPS ATyR payroll file](https://uybps.businessutil.com/) - Payroll spreadsheet to the BPS ATyR nómina file
+- [BrOffshore](https://broffshore.businessutil.com/) - Foreign shares tax for the Brazilian DIRPF
 - [Carnê-Leão import](https://carneleao.businessutil.com/) - Build Carnê-Leão Web import files from your sheet
 - [CFDI Deducciones](https://cfdideducciones.businessutil.com/) - Audit personal CFDI invoices for 2026 taxes
 - [CFDI to DIOT TXT](https://cfdidiot.businessutil.com/) - CFDI XML to DIOT carga masiva TXT
