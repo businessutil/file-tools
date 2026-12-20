@@ -445,6 +445,7 @@ This list is kept by the team that makes these tools ([businessutil.com](https:/
 - [NameAudit](https://nameaudit.businessutil.com/) - Find names OneDrive will reject
 - [NessusXlsx](https://nessusxlsx.businessutil.com/) - Nessus scans to one Excel table
 - [NewmanCSV](https://newmancsv.businessutil.com/) - Newman run results to CSV
+- [OFT File Viewer](https://oftopen.businessutil.com/) - Open Outlook .oft email templates without Outlook, in your browser
 - [OpenAPI to Excel](https://openapixlsx.businessutil.com/) - OpenAPI and Swagger endpoints to Excel
 - [Outlook Autocomplete List Reader](https://outlookauto.businessutil.com/) - Turn your Outlook autocomplete file into a CSV and vCard of remembered addresses
 - [Outlook File Reader](https://ostopen.businessutil.com/) - Open an Outlook .pst or .ost file without Outlook and export its messages
